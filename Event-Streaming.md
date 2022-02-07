@@ -7,6 +7,7 @@ at times, registration fails, it is due to is_producer_online returns falls, you
 case when one of your client is offline, code uses `from frappe.utils.data import get_url`
 
 for get_url to work correctly you need to have following entry in site_config.json for each server
+
 `"host_name": "https://art13.greycube.in"`
 
 
