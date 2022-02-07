@@ -32,4 +32,4 @@ URL will be https://greylocal.ngrok.io
 
 OR
 
-lt --port 8001 --local-host localhost --subdomain greylocal
+`lt --port 8001 --local-host localhost --subdomain greylocal`
