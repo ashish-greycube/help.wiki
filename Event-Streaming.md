@@ -14,9 +14,14 @@ for get_url to work correctly you need to have following entry in site_config.js
 
 * Manual pull
 
-run 
+run from console
+
 from frappe.event_streaming.doctype.event_update_log.event_update_log import notify_consumers
+
 notify_consumers()
-consumers is updated when message has been read by consumer, so he is not resent the same message on the next sync
+
+* Event update log
+
+Event update log: consumers is updated when message has been read by consumer, so he is not resent the same message on the next sync
 
 * Ngrok for local
