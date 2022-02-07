@@ -26,7 +26,7 @@ Event update log: consumers is updated when message has been read by consumer, s
 
 * **Ngrok for local**
 
-`http -host-header=localhost -subdomain greylocal 8001`
+`ngrok http -host-header=localhost -subdomain greylocal 8001`
 
 URL will be https://greylocal.ngrok.io
 
