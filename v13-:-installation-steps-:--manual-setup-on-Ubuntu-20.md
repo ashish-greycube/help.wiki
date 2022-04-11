@@ -126,6 +126,12 @@ sudo bench setup production frappe
 
 sudo supervisorctl stop all
 sudo supervisorctl start all
+
+sudo bench setup production frappe
+sudo supervisorctl stop all
+sudo supervisorctl start all
+bench restart
+
 ```
 
 **SSL Setup**
