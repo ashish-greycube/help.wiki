@@ -41,7 +41,9 @@ su - frappe
 ```
 
 **MariaDB setup**
+
 mysql root user name is root
+
 ```sh
 sudo apt-key adv --fetch-keys 'https://mariadb.org/mariadb_release_signing_key.asc'
 sudo apt install software-properties-common
