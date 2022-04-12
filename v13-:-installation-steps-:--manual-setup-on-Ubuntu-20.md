@@ -137,10 +137,6 @@ bench restart
 **SSL Setup**
 [SSL Steps](https://github.com/jigneshpshah/greycube_helpmanual/wiki/SSL-installation-via-certbot)
 
-> sites/common_site_config.json
-> "gunicorn_workers": 25,
-> Recommended number is 2 * num_cores + 1
-> $ nproc
 
 **bench restart**
 
