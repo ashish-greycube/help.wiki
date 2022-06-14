@@ -65,7 +65,8 @@ sudo nano /etc/mysql/mariadb.conf.d/mariadb.cnf
 > [innodb-buffer-pool-size        = 5462M
 > Default 128M is very low. Expert opinion is that it should be 70-80% of total memory
 > $htop
-> for 8GB = 6144MB]
+> for 8GB = 6144MB
+> for 2GB = 1638 MB]
 
 ```sh
 sudo systemctl restart mariadb
