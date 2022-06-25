@@ -89,6 +89,8 @@ exit
 su - frappe
 nvm install 14
 npm install -g yarn
+sudo ln -s $(which node) /usr/bin/
+
 ```
 
 **PDF**
