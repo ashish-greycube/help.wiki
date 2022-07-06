@@ -108,6 +108,7 @@ cd ..
 **bench and frappe**
 
 ```sh
+sudo apt install python3.8-venv
 sudo systemctl enable redis-server
 sudo chown frappe -R /home/frappe
 sudo pip3 install frappe-bench
