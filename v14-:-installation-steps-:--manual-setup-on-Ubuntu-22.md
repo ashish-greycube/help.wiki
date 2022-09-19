@@ -114,6 +114,15 @@ bench setup nginx
 sudo supervisorctl restart all
 sudo bench setup production [frappe-user]
 
+sudo supervisorctl reload
+sudo nano /etc/supervisor/supervisord.conf
+
+chmod=0760
+chown=frappe:frappe
+
+sudo supervisorctl reload
+
+bench restart
 
 ```
 
