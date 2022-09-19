@@ -62,7 +62,9 @@ collation-server = utf8mb4_unicode_ci
 
 [mysql]
 default-character-set = utf8mb4
+```
 
+```sh
 service mysql restart
 ```
 
