@@ -159,6 +159,6 @@ bench --site g13.greycube.in  restore 20220324_173712-greycube_in-database.sql.g
 **error**
 ```
 [Errno 13] Permission denied: file: /usr/lib/python3/dist-packages/supervisor/xmlrpc.py
+```
 [link](https://discuss.erpnext.com/t/error-class-permissionerror-errno-13-permission-denied-file-usr-lib-python3-dist-packages-supervisor-xmlrpc-py-line-560/93632/5)
 
-```
