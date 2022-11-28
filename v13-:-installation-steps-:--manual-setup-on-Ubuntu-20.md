@@ -108,6 +108,7 @@ cd ..
 **bench and frappe**
 
 ```sh
+sudo apt-get install virtualenv
 sudo apt install python3.8-venv
 sudo systemctl enable redis-server
 sudo chown frappe -R /home/frappe
@@ -153,4 +154,11 @@ cd /home/frappe/frappe-bench supervisorctl restart frappe-bench-workers: frappe-
 
 ```
 bench --site g13.greycube.in  restore 20220324_173712-greycube_in-database.sql.gz --with-public-files 20220324_173712-greycube_in-files.tar --with-private-files 20220324_173712-greycube_in-private-files.tar
+```
+
+**error**
+```
+[Errno 13] Permission denied: file: /usr/lib/python3/dist-packages/supervisor/xmlrpc.py
+[link](https://discuss.erpnext.com/t/error-class-permissionerror-errno-13-permission-denied-file-usr-lib-python3-dist-packages-supervisor-xmlrpc-py-line-560/93632/4)
+
 ```
