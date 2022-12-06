@@ -134,6 +134,11 @@ sudo supervisorctl stop all
 sudo supervisorctl start all
 
 sudo bench setup production frappe
+sudo nano /etc/supervisor/supervisord.conf
+(Add these lines under [unix_http_server])
+chmod=0760
+chown=frappe:frappe
+
 sudo supervisorctl stop all
 sudo supervisorctl start all
 bench restart
