@@ -167,3 +167,15 @@ bench --site g13.greycube.in  restore 20220324_173712-greycube_in-database.sql.g
 ```
 [link](https://discuss.erpnext.com/t/error-class-permissionerror-errno-13-permission-denied-file-usr-lib-python3-dist-packages-supervisor-xmlrpc-py-line-560/93632/5)
 
+**error**
+```
+nginx error
+sudo nano /etc/nginx/nginx.conf
+
+after default_type application/octet-stream;
+
+log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+                  '$status $body_bytes_sent "$http_referer" '
+                  '"$http_user_agent" "$http_x_forwarded_for"';
+```
+[link](https://codewithkarani.com/2022/08/03/unknown-log-format-main-nginx/)
