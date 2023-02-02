@@ -6,3 +6,6 @@ For css, use
 text-align:justify;
 text-justify:inter-word; 
 line-height: 2.2; 
+
+links:
+https://www.w3schools.com/cssref/tryit.php?filename=trycss3_text-justify
