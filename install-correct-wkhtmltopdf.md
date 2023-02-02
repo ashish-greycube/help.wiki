@@ -9,3 +9,4 @@
 * `sudo cp /usr/local/bin/wkhtmlto* /usr/bin/`
 * `sudo chmod a+x /usr/bin/wk*`
 * `cd ..`
+* `wkhtmltopdf -V`
