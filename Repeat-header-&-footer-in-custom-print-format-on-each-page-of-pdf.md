@@ -1,14 +1,15 @@
 **Follow following steps:**
 
-1. Create letter head.
-   Letter head & footer based on HTML. And write HTML content over there.
+1. 1. Create letter head.
+     Letter head & footer based on HTML. And write HTML content over there.
 2. Open Print Settings
-   Enable Repeat Header and Footer in PDF
-   Enable Print with letterhead
-   Enable Allow Print for Draft
-   Enable Send Print as PDF
-   Select Print Style : Mordern
-3. In print format:
+    Enable Repeat Header and Footer in PDF
+    Enable Print with letterhead
+    Enable Allow Print for Draft
+    Enable Send Print as PDF
+    Select Print Style : Mordern
+3.  In print format:
+
    For header write following code:
 
    `{%- from "templates/print_formats/standard_macros.html" import add_header, render_field, print_value, fieldmeta,
