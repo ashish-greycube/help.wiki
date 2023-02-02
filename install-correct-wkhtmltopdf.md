@@ -10,3 +10,9 @@
 * `sudo chmod a+x /usr/bin/wk*`
 * `cd ..`
 * `wkhtmltopdf -V`
+
+
+***
+
+if required
+* `sudo apt-get install xfonts-75dpi`
