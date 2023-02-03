@@ -11,7 +11,7 @@
     Enable Print with letterhead
     Enable Allow Print for Draft
     Enable Send Print as PDF
-    Select Print Style : Mordern
+    
 4.  In print format:
 
    For header write following code:
