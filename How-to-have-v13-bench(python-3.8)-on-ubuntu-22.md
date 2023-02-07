@@ -16,6 +16,7 @@ First check python version,<br>
 `env/bin/pip install -e apps/frappe -e apps/erpnext`<br><br>
 
 ### How to know python version on bench:
-`source env/bin/activate`
+`source env/bin/activate`<br>
+`python`
 
 
