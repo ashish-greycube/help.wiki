@@ -102,7 +102,7 @@ sudo su frappe
 pip install markupsafe==2.0.1
 pip install setuptools==59.5.0
 
-sudo pip3 install -I frappe-bench==5.14.3
+sudo pip3 install -I frappe-bench==5.16.1
 bench init --frappe-branch version-14 frappe-bench
 
 cd frappe-bench/
