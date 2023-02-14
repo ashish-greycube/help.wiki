@@ -3,16 +3,12 @@
 1. Run following command first to check wkhtmltopdf version
      wkhtmltopdf -V
      It should be wkhtmltopdf 0.12.5 (with patched qt)
-2.  Create letter head.
-     Letter head & footer based on HTML. And write HTML content over there.
-3.   Open Print Settings
+2.   Open Print Settings
   
     Enable Repeat Header and Footer in PDF
     Enable Print with letterhead
-    Enable Allow Print for Draft
-    Enable Send Print as PDF
     
-4.  In print format:
+3.  In print format:
 
    For header write following code:
 
