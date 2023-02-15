@@ -11,25 +11,32 @@
 
    For header write following code:
 
-
 `{%- from "templates/print_formats/standard_macros.html" import add_header, render_field, print_value, fieldmeta, get_width, get_align_class with context -%}`
 
-`{% if print_settings.repeat_header_footer %}`<br>
-    `<div id="header-html" class="hidden-pdf">`<br>
-        `{% if letter_head and not no_letterhead %}`<br>
-            `<div class="letter-head">{{ letter_head }}</div>`<br>
-        `{% else%}`<br>
-             Your custom header code<br>
-        `{% endif %}`<br>
-   `</div>`<br>
-`{% endif %}`<br>
+`{% if print_settings.repeat_header_footer %}`
+    `<div id="header-html" class="hidden-pdf">`
+        `{% if letter_head and not no_letterhead %}`
+            `<div class="letter-head">{{ letter_head }}</div>`
+        `{% else%}`
+             `<div>`
+               `<table>`
+                `<tr></tr>`
+               `</table>`
+               `</div>`
+        `{% endif %}`
+   `</div>`
+`{% endif %}`
 
-`{% if print_settings.repeat_header_footer %}`<br>
-`<div id="footer-html" class="hidden-pdf">`<br>
-    `{% if not no_letterhead and footer %} <br>
-      <div class="letter-head-footer"> {{ footer }} </div>`<br>
-    `{% else %}`<br>
-        Your custom footer code<br>
- `{% endif %}`<br>
-`</div>`<br>
-`{% endif %}`<br>
+`{% if print_settings.repeat_header_footer %}`
+`<div id="footer-html" class="hidden-pdf">`
+    `{% if not no_letterhead and footer %}`
+      `<div class="letter-head-footer"> {{ footer }} </div>`
+    `{% else %}`
+        `<div>`
+               `<table>`
+                `<tr></tr>`
+               `</table>`
+               `</div>`
+ `{% endif %}`
+`</div>`
+`{% endif %}`
