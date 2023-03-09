@@ -1,3 +1,4 @@
+### Throw
 ```
 frappe.throw({
            title: __("Not Available"),
@@ -5,3 +6,5 @@ frappe.throw({
            indicator: 'orange'
 	   });
 ```
+
+***
