@@ -47,4 +47,4 @@
 > </div> 
 
 [7] Imp code line :   
-`<div class="row section-break totalsection" style="**position:fixed!important;bottom:0px!important;**width:100%;">`
+`<div class="row section-break totalsection" style="position:fixed!important;bottom:0px!important;width:100%;">`
