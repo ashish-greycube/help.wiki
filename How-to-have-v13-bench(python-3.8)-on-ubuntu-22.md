@@ -20,3 +20,19 @@ First check python version,<br>
 `python`
 
 
+
+***
+### You have python 3.6 and want to upgrade to 3.8:
+**Root user**
+* sudo apt install python3.8 python3.8-dev
+* sudo apt install python3.8-venv
+* sudo apt install virtualenv
+
+
+**Frappe user**
+* mv env env-old
+* virtualenv --python python3.8 env
+* env/bin/pip install -U pip
+* env/bin/pip install -e apps/frappe -e apps/erpnext
+* do above for all apps in sites/apps.txt
+* rm -rf env-old
