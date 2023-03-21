@@ -138,6 +138,10 @@ sudo bench setup production frappe
 sudo supervisorctl stop all
 sudo supervisorctl start all
 
+bench config dns_multitenant on
+
+***
+
 sudo bench setup production frappe
 sudo nano /etc/supervisor/supervisord.conf
 (Add these lines under [unix_http_server])
