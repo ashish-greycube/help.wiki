@@ -35,9 +35,6 @@ sudo reboot
 
 ```sh
 sudo apt install python3-minimal build-essential python3-setuptools
-adduser frappe
-usermod  -aG sudo frappe
-su - frappe
 ```
 
 **MariaDB setup**
@@ -72,6 +69,12 @@ sudo nano /etc/mysql/mariadb.conf.d/mariadb.cnf
 ```sh
 sudo systemctl restart mariadb
 sudo systemctl enable mariadb
+```
+
+```sh
+adduser frappe
+usermod  -aG sudo frappe
+su - frappe
 ```
 
 **Install all required packages**
