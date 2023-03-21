@@ -52,6 +52,8 @@ sudo apt install mariadb-server mariadb-client -y
 ```sh
 sudo mysql_secure_installation
 ```
+![image](https://user-images.githubusercontent.com/29812965/226583091-078a2ed8-552d-439a-9ed6-649be81a4bf4.png)
+
 
 ```sh
 sudo nano /etc/mysql/mariadb.conf.d/mariadb.cnf
