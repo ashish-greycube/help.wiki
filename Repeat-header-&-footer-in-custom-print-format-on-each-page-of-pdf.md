@@ -9,7 +9,7 @@
     
 3.  In print format:
 
-   For header write following code:
+   ### For header write following code:
 
 ```
 {%- from "templates/print_formats/standard_macros.html" import add_header, render_field, print_value, fieldmeta, get_width, get_align_class with context -%}
@@ -27,7 +27,10 @@
         {% endif %}
    </div>
 {% endif %}
+```
+###  For footer
 
+```
 {% if print_settings.repeat_header_footer %}
 <div id="footer-html" class="hidden-pdf">
     {% if not no_letterhead and footer %}
