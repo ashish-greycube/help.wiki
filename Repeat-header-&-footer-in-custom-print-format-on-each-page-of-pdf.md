@@ -57,3 +57,4 @@
 > </div>
 > {% endif %}
 '''
+`<div class="letter-head-footer"> {{ footer }} </div>`
