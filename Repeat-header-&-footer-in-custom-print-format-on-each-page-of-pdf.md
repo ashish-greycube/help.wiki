@@ -40,3 +40,20 @@
  `{% endif %}`
 `</div>`
 `{% endif %}`
+
+
+'''
+{% if print_settings.repeat_header_footer %}
+<div id="footer-html" class="hidden-pdf">
+    {% if not no_letterhead and footer %}
+      <div class="letter-head-footer"> {{ footer }} </div>
+    {% else %}
+        <div>
+               <table>
+                <tr></tr>
+               </table>
+               </div>
+ {% endif %}
+</div>
+{% endif %}
+'''
