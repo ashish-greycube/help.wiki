@@ -191,8 +191,8 @@ log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
 
 
 ***
-X509_V_FLAG_CB_ISSUER_CHECK
-
+### X509_V_FLAG_CB_ISSUER_CHECK
+[link](https://stackoverflow.com/questions/73830524/attributeerror-module-lib-has-no-attribute-x509-v-flag-cb-issuer-check)
 ```
 sudo nano /usr/lib/python3/dist-packages/OpenSSL/crypto.py
 ```
