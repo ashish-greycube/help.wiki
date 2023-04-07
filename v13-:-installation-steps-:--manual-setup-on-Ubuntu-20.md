@@ -126,7 +126,7 @@ bench get-app erpnext https://github.com/frappe/erpnext --branch version-13
 ```
 
 ```sh
-bench new-site sitename --admin-password adminpwd  --mariadb-root-password mariadbpwd --db-name dbname
+bench new-site sitename --admin-password adminpwd  --mariadb-root-password mariadbpwd --db-name dbname --install-app erpnext
 ```
 
 **Production setup**
