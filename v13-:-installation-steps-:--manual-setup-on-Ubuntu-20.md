@@ -188,3 +188,20 @@ log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
                   '"$http_user_agent" "$http_x_forwarded_for"';
 ```
 [link](https://codewithkarani.com/2022/08/03/unknown-log-format-main-nginx/)
+
+
+***
+X509_V_FLAG_CB_ISSUER_CHECK
+
+```
+sudo nano /usr/lib/python3/dist-packages/OpenSSL/crypto.py
+```
+
+ctrl+shift+- 1573 <-- comment out
+
+```
+sudo rm -rf /usr/lib/python3/dist-packages/OpenSSL
+sudo pip3 install pyopenssl
+sudo pip3 install pyopenssl --upgrade
+
+```
