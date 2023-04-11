@@ -8,3 +8,10 @@ OS : windows 10
 
 
 https://github.com/frappe/biometric-attendance-sync-tool
+
+
+***
+![image](https://user-images.githubusercontent.com/29812965/231136959-28520888-abf2-4077-955f-59afb14b13aa.png)
+
+***
+Run : C:\Program Files\auto_attendence_greycube\biometric-attendance-sync-tool-v1.0-win64\attendance-sync.exe
