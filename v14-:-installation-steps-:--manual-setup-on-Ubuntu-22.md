@@ -10,7 +10,7 @@ https://discuss.erpnext.com/t/guide-how-to-install-erpnext-v14-on-linux-ubuntu-s
 sudo ufw allow 22,25,143,80,443,3306,3022,8000/tcp
 sudo ufw enable
 date
-timedatectl set-timezone "Asia/Kolkata"  "Asia/Riyadh"
+~~ timedatectl set-timezone "Asia/Kolkata"  "Asia/Riyadh" ~~
 sudo apt-get update -y
 sudo apt-get upgrade -y
 sudo nano /etc/environment
@@ -27,10 +27,7 @@ LANG=en_US.UTF-8
 **Python and add user**
 
 ```sh
-sudo adduser [frappe-user]
-usermod -aG sudo [frappe-user]
-su [frappe-user] 
-cd /home/[frappe-user]/
+
 
 sudo apt-get install git
 
@@ -96,7 +93,12 @@ sudo npm install -g yarn
 
 **INSTALL FRAPPE BENCH**
 ```sh
-sudo su frappe
+sudo adduser [frappe-user]
+usermod -aG sudo [frappe-user]
+su [frappe-user] 
+cd /home/[frappe-user]/
+
+
 
 # use different versions because latest is breaking
 pip install markupsafe==2.0.1
