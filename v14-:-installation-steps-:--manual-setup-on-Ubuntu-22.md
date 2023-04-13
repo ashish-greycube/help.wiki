@@ -10,7 +10,7 @@ https://discuss.erpnext.com/t/guide-how-to-install-erpnext-v14-on-linux-ubuntu-s
 sudo ufw allow 22,25,143,80,443,3306,3022,8000/tcp
 sudo ufw enable
 date
----timedatectl set-timezone "Asia/Kolkata"  "Asia/Riyadh"---
+~~timedatectl set-timezone "Asia/Kolkata"  "Asia/Riyadh"~~
 sudo apt-get update -y
 sudo apt-get upgrade -y
 sudo nano /etc/environment
