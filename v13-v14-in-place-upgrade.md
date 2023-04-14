@@ -2,6 +2,15 @@ https://cloud.erpgulf.com/blog/support-forum/erpnext-upgrade-from-version-13-to-
 
 Do steps 1-7 <-- do with root user
 
+[Note (General Information):When doing 1st step (as a root user) use following to go to frappe-bench folder:
+cd /home/frappe
+then,
+cd frappe-bench/apps/erpnext
+You  will see full path like this:
+root@vmi790538:/home/frappe/frappe-bench/apps/erpnext#]
+
+
+
 Do step 8 onwards with frappe user
 8- Upgrade Node <-- do with frappe user
 ```sh
