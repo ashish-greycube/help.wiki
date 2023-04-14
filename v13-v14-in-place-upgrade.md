@@ -35,7 +35,9 @@ nvm install node
 sudo apt-get install npm
 ```
 12 - use 
+```sh
 bench switch-to-branch version-14 frappe erpnext --upgrade 
+```
 
 13 - 
 bench get-app https://github.com/resilient-tech/india-compliance.git --branch version-14
