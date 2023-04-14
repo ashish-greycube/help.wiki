@@ -10,6 +10,7 @@ curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
 source ~/.profile
 nvm install node
 sudo apt-get install npm
+npm install -g yarn
 ```
 
 
