@@ -2,6 +2,29 @@ https://cloud.erpgulf.com/blog/support-forum/erpnext-upgrade-from-version-13-to-
 
 7 - Upgrade PIP 
 <-- do with root user
+```sh
+curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
+
+pip install html5lib
+
+pip3 install --upgrade pip
+
+sudo apt-get remove python3-apt -y
+
+sudo apt-get install python3-apt -y
+
+
+
+check PIP verison and confirm.
+
+pip --version
+
+pip 22.2.2 from /home/erpnext/.local/lib/python3.10/site-packages/pip (python 3.10)
+
+pip3 --version
+
+pip 22.2.2 from /home/erpnext/.local/lib/python3.10/site-packages/pip (python 3.10)
+```
 
 8- Upgrade Node <-- do with frappe user
 ```sh
