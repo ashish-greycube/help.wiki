@@ -65,6 +65,8 @@ sudo apt-get install npm
 sudo npm install -g yarn
 
 sudo apt-get install xvfb libfontconfig wkhtmltopdf
+[Again run sudo apt-get install redis-server by frappe user. so it will be like as below:]
+frappe@vmi790538:~$ sudo apt-get install redis-server
 
 sudo -H pip3 install -I frappe-bench
 bench init --frappe-branch version-14 frappe-bench
