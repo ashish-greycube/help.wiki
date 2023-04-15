@@ -44,7 +44,7 @@ default-character-set = utf8mb4
 ```
 ```sh
 sudo service mysql restart
-sudo apt-get install redis-server
+
 ```
 
 **Add frappe user**
@@ -53,6 +53,8 @@ sudo adduser frappe
 usermod -aG sudo frappe
 su frappe
 cd /home/frappe/
+
+sudo apt-get install redis-server
 
 sudo apt install curl
 curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
