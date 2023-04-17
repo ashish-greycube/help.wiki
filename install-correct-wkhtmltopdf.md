@@ -1,3 +1,4 @@
+* `Run below commands by frappe user`
 * `wkhtmltopdf -V`
 * It should be wkhtmltopdf 0.12.5 (with patched qt)
 ```sh
