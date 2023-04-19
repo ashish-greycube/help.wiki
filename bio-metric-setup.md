@@ -29,7 +29,8 @@ empty logs folder
 https://www.splinterware.com/download/ssfree.exe
 ![2023-04-19_13-11](https://user-images.githubusercontent.com/29812965/233004818-fab6f145-6e49-4b7c-902e-cf3045734648.png)
 
-
+```
 C:\Program Files\Python310\python.exe
 -c "from erpnext_sync import main; main()"
 C:\Program Files\auto_attendence_greycube\biometric-attendance-sync-tool-v1.0-win64
+```
