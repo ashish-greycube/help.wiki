@@ -25,7 +25,7 @@ sudo apt install python3.10-venv
 
 ```ssh
 sudo apt-get install software-properties-common
-sudo apt install mariadb-server
+sudo apt install mariadb-server mariadb-client
 sudo mysql_secure_installation
 # Change the root password? [Y/n]: Y
 
