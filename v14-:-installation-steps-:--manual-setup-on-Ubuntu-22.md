@@ -94,6 +94,7 @@ bench new-site site1.local --db-name site1db
 bench --site site1.local enable-scheduler
 bench --site site1.local set-maintenance-mode off
 sudo bench setup production frappe
+sudo bench setup sudoers $(whoami)
 bench config dns_multitenant on
 bench setup nginx
 bench restart
