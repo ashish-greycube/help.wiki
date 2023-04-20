@@ -90,11 +90,13 @@ sudo -H python3 -m pip install --upgrade setuptools cryptography psutil
 **NVM and yarn**
 
 ```sh
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
-exit
-su - frappe
-nvm install 14
-npm install -g yarn
+
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
+source ~/.profile
+nvm install node
+
+sudo apt-get install npm
+sudo npm install -g yarn
 sudo ln -s $(which node) /usr/bin/
 
 ```
@@ -117,7 +119,7 @@ sudo apt-get install virtualenv
 sudo apt install python3.8-venv
 sudo systemctl enable redis-server
 sudo chown frappe -R /home/frappe
-sudo pip3 install frappe-bench
+sudo -H pip3 install -I frappe-bench
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
 bench init /home/frappe/frappe-bench --frappe-path https://github.com/frappe/frappe --frappe-branch version-13 --python python3
 cd /home/frappe/frappe-bench
@@ -134,14 +136,14 @@ bench new-site sitename --admin-password adminpwd  --mariadb-root-password maria
 ```sh
 cd /home/frappe/frappe-bench
 sudo bench setup production frappe
-
+sudo bench setup sudoers $(whoami)
 sudo supervisorctl stop all
 sudo supervisorctl start all
 
 bench config dns_multitenant on
 
 ***
-
+only if required
 sudo bench setup production frappe
 sudo nano /etc/supervisor/supervisord.conf
 (Add these lines under [unix_http_server])
