@@ -91,13 +91,11 @@ sudo -H python3 -m pip install --upgrade setuptools cryptography psutil
 
 ```sh
 
-curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
-source ~/.profile
-nvm install node
-
-sudo apt-get install npm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
+source ~/.bashrc
+nvm install 14
+node -v
 sudo npm install -g yarn
-sudo ln -s $(which node) /usr/bin/
 
 ```
 
