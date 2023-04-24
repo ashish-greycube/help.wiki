@@ -64,6 +64,8 @@ nvm install node
 sudo apt-get install npm
 sudo npm install -g yarn
 
+
+sudo apt-get remove wkhtmltopdf
 cd /tmp
 wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb
 sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb
@@ -102,8 +104,9 @@ chmod=0760
 chown=frappe:frappe
 sudo supervisorctl reload
 
-sudo bench setup production frappe
+
 sudo bench setup sudoers $(whoami)
+sudo bench setup production frappe
 bench config dns_multitenant on
 bench setup nginx
 bench restart
