@@ -82,6 +82,9 @@ sudo apt-get install xvfb libfontconfig
 
 
 sudo -H pip3 install -I frappe-bench
+
+logout and login of frappe user
+
 bench init --frappe-branch version-14 frappe-bench
 cd frappe-bench/
 chmod -R o+rx /home/frappe/
@@ -93,19 +96,18 @@ bench get-app hrms
 bench new-site site1.local --db-name site1db
 bench --site site1.local enable-scheduler
 bench --site site1.local set-maintenance-mode off
+
+sudo nano /etc/supervisor/supervisord.conf
+chmod=0760
+chown=frappe:frappe
+sudo supervisorctl reload
+
 sudo bench setup production frappe
 sudo bench setup sudoers $(whoami)
 bench config dns_multitenant on
 bench setup nginx
 bench restart
 sudo supervisorctl restart all
-```
-```
-only if required
-sudo nano /etc/supervisor/supervisord.conf
-chmod=0760
-chown=frappe:frappe
-sudo supervisorctl reload
 ```
 
 **SSL Setup**
