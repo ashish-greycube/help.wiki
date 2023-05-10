@@ -22,7 +22,8 @@ These are main properties to create custom size of pdf page.It will adjust page 
   }```
 It will create another div inside given page size.You can add other properties also to adjust the div inside page.
 
-**So HTML will be like:<br>**
+**So HTML will be like:**
+
 ```<div class="reddiv" style="border:1px solid black;padding:1mm;background-color:red;">
     <!-- content of red div goes here -->
  </div>```
