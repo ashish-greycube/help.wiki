@@ -20,7 +20,7 @@ like: git,MySQL server,Redis Server, libfontconfig wkhtmltopdf, curl, yarn.
    ```
 [6] Run below command to use node v16:
     ```nvm use 16
-    ```
+    ```<br>
 [7] Now run below command to initialize frappe bench of branch version 12:
     ```
 bench init /home/greycube/v12-bench --frappe-path https://github.com/frappe/frappe --frappe-branch version-12 --python /usr/bin/python3.8
