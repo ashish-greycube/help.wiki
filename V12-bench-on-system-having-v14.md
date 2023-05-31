@@ -27,7 +27,7 @@ like: git,MySQL server,Redis Server, libfontconfig wkhtmltopdf, curl, yarn.
     ```
 [8] Run below command to initialize frappe bench v12:
 ```
-bench init /home/greycube/v12-bench --frappe-path https://github.com/frappe/frappe --frappe-branch version-12 --python /usr/bin/python3.6
+bench init /home/greycube/v12-bench --frappe-path https://github.com/frappe/frappe --frappe-branch version-12 --python /usr/bin/python3.8
 ```
 [9] Create site:
 ```
