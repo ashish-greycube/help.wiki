@@ -163,7 +163,7 @@ def build_xlsx_response(data, filename):
 ```
    bench --site test12 install-app erpnext
 ```
-[12] Everytime when you try to install any app, first change xlxsutils.py by above code,then install app and then revert file to original content.
+[12] Everytime when you try to install any app, first change xlxsutils.py by above code,then install app and then revert file to original content.<br>
 [13] To change xlsxutils.py to its original content,In terminal,Go to frappe-bench->apps->frappe, do following:
 ```
 $ git checkout .
