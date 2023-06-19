@@ -92,8 +92,8 @@ cd frappe-bench/
 chmod -R o+rx /home/frappe/
 
 bench get-app --branch version-14 erpnext
-bench get-app payments
-bench get-app hrms
+bench get-app payments --branch version-14
+bench get-app hrms --branch version-14
 
 bench new-site site1.local --db-name site1db
 bench --site site1.local enable-scheduler
