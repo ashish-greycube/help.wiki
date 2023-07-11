@@ -34,3 +34,4 @@ C:\Program Files\Python310\python.exe
 -c "from erpnext_sync import main; main()"
 C:\Program Files\auto_attendence_greycube\biometric-attendance-sync-tool-v1.0-win64
 ```
+shift type to be defined and mentioned in config file
