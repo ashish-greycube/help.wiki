@@ -34,4 +34,12 @@ C:\Program Files\Python310\python.exe
 -c "from erpnext_sync import main; main()"
 C:\Program Files\auto_attendence_greycube\biometric-attendance-sync-tool-v1.0-win64
 ```
-shift type to be defined and mentioned in config file
+### shift type to be defined and mentioned in config file
+```
+shift_type_device_mapping = [
+    {'shift_type_name': 'Shift1', 'related_device_id': ['test_1','test_2']}
+]
+```
+for hourly shift_type.process_auto_attendance_for_all_shifts to run and mark attendance, following fields should have value
+
+![image](https://github.com/ashish-greycube/help/assets/29812965/e8643e5c-c09e-44f8-aabf-89f3f1e09460)
