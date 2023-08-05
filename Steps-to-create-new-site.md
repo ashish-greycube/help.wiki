@@ -15,7 +15,7 @@ Administrator pwd: Pl_dmin2023#sdfE
 [3] In frappe-bench, run below command to check weather site name points to ip address or not <br>
 `ping ploto.etqansoft.com`
 
-[4] Run below commands in frappe-bench <br>
+[4] Run below commands in frappe-bench to create backup of original nginx.conf file to nginx.conf_aug_5 in same directory.<br>
 ```
 cd config
 cp nginx.conf nginx.conf_aug_5                   -----[aug_5 is current month and date]
