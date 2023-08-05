@@ -5,9 +5,7 @@ ploto.etqansoft.com
 
 [2] create site
 
-`bench new-site ploto.etqansoft.com --db-name ploto13 --install-app erpnext`
-
-Administrator pwd: Pl_dmin2023#sdfE
+`bench new-site ploto.etqansoft.com --db-name ploto13 --admin-password XXX --install-app erpnext`
 
 `bench --site ploto.etqansoft.com install-app limit` <br>
 `bench --site ploto.etqansoft.com enable-scheduler`
