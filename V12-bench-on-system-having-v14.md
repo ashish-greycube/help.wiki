@@ -7,7 +7,10 @@ like: git,MySQL server,Redis Server, libfontconfig wkhtmltopdf, curl, yarn.
    ```
      sudo add-apt-repository ppa:deadsnakes/ppa
      sudo apt-get update
-     sudo apt-get install python3.8
+     sudo apt install python3.8 python3.8-dev
+     sudo apt install python3.8-venv
+     sudo apt install virtualenv
+     virtualenv --python python3.8 env
    ```
 [3] v14 bench uses latest version of node 18. So for v12 bench, node v14 is required.
 [4] nvm is already installed in system. Can check nvm is there or not and which node version is by default running by below command:
