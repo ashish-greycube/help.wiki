@@ -104,8 +104,10 @@ bench --site site1.local set-maintenance-mode off
 sudo bench setup production frappe
 
 sudo nano /etc/supervisor/supervisord.conf
+
 chmod=0760
 chown=frappe:frappe
+
 sudo supervisorctl reload
 
 sudo bench setup sudoers $(whoami)
