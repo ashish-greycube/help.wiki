@@ -102,14 +102,21 @@ bench --site site1.local set-maintenance-mode off
 
 
 sudo bench setup production frappe
-
+--------------
 sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
 chown=frappe:frappe
 
 sudo supervisorctl reload
+-------------
 
+```
+
+**SSL Setup**
+[SSL Steps](https://github.com/jigneshpshah/greycube_helpmanual/wiki/SSL-installation-via-certbot)
+
+```
 sudo bench setup sudoers $(whoami)
 
 bench config dns_multitenant on
@@ -117,6 +124,3 @@ bench setup nginx
 bench restart
 sudo supervisorctl restart all
 ```
-
-**SSL Setup**
-[SSL Steps](https://github.com/jigneshpshah/greycube_helpmanual/wiki/SSL-installation-via-certbot)
