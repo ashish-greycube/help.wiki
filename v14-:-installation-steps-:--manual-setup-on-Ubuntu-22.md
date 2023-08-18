@@ -96,6 +96,9 @@ bench get-app payments --branch version-14
 bench get-app hrms --branch version-14
 
 bench new-site site1.local --db-name site1db
+bench --site site1.local install-app erpnext
+bench --site site1.local install-app payments
+bench --site site1.local install-app hrms
 bench --site site1.local enable-scheduler
 bench --site site1.local set-maintenance-mode off
 
