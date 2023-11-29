@@ -95,7 +95,9 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 source ~/.bashrc
 nvm install 14
 node -v
-sudo npm install -g yarn
+sudo apt-get update \
+  && sudo apt-get install npm \
+  && sudo npm install -g yarn
 
 ```
 
