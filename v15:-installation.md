@@ -14,7 +14,7 @@ https://github.com/frappe/erpnext/wiki/Migration-Guide-to-ERPNext-version-15
 
 ```sh
 timedatectl list-timezones
-sudo timedatectl set-timezone Asia/Calcutta
+sudo timedatectl set-timezone Asia/Calcutta Asia/Bahrain
 timedatectl
 ```
 
