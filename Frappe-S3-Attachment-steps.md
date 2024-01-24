@@ -9,7 +9,7 @@ pip3 install botocore -U
 pip3 install boto3 -U
 ```
 
-### to get AWS Key/AWS Secret
+###[A] to get AWS Key/AWS Secret
 1) go to security credentials
 ![image](https://github.com/ashish-greycube/help/assets/29812965/755a2d5d-85b5-4b4d-84b1-8ed4bfb614fc)
 2) create access key
@@ -17,7 +17,7 @@ pip3 install boto3 -U
 3) put keys in  S3 File Attachment
 ![image](https://github.com/ashish-greycube/help/assets/29812965/94d816b1-9774-441e-9998-e8579d753627)
 
-### get bucket and folder name
+###[B] get bucket and folder name
 1) from services->storage-->s3 
 ![image](https://github.com/ashish-greycube/help/assets/29812965/1a52d19d-1536-416f-b017-a12a95515061)
 2) create bucket : choose acl enabled and correct aws region
@@ -30,7 +30,7 @@ pip3 install boto3 -U
 ![image](https://github.com/ashish-greycube/help/assets/29812965/4d4fefd4-ec92-443b-9b51-a260462eafb6)
 ![image](https://github.com/ashish-greycube/help/assets/29812965/eed31d7a-4197-4118-83f7-47f58f44fa9a)
 
-### go to any doctype and attach file, it should get uploaded to s3 amazon
+###[C] go to any doctype and attach file, it should get uploaded to s3 amazon
 
 
 
