@@ -19,4 +19,16 @@
 
    > bench start
 
-4. 
+4. Create Bundle file in:
+   > app -> public -> js(e.g.library.bundle.js)
+
+5. Import js-confetti library in *bundle.js* file
+   - after importing 2 .js files are added in 
+
+     > app -> public -> dist -> js(folder)
+
+6. In page's .js file add bundle.js file:
+   > frappe.require(['library.bundle.js'() =>{}])
+
+Now, You can show the impact or styling of bundle.js file in your desk(page)!!
+
