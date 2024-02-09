@@ -23,7 +23,10 @@
    > app -> public -> js(e.g.library.bundle.js)
 
 5. Import js-confetti library in *bundle.js* file
-   - after importing 2 .js files are added in 
+
+   <img src="https://github.com/ashish-greycube/help/assets/155972304/0a3d6c5a-dac1-4ab0-886d-e31b562fee36" alt="image" width="600">
+
+   - after importing js-confetti, 2 .js files are added in 
 
      > app -> public -> dist -> js(folder)
 
@@ -32,5 +35,32 @@
 
 Now, You can show the impact or styling of bundle.js file in your desk(page)!!
 
+
+
+### Assets Bundling in Web :
+
+- Installation steps for external js library are same as for page
+
+1. Create new .html file in 
+
+   > app -> www (e.g. library.html)
+
+2. In .html file add template using jinja
+
+   > {%- extends "templates/web.html" -%}
+
+3. Add bundle.js file in .html file using jinja
+
+   > {%- block script -%} <br>
+   {{ include_script('library.bundle.js') }} <br>
+   {%- endblock -%}
+
+Now, You can show the impact or styling of bundle.js file in your web page !!
+
+- If you want to give impact of bundle.js file in all web pages :
+
+   Add bundle.js file in app's hooks.py file 
+
+   > web_include_js = ['library.bundle.js']
 
 
