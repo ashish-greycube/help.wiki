@@ -7,7 +7,7 @@
 
 2. In terminal install any external javascript library in your app using yarn.
 ```sh
-   > yarn add js-confetti
+   yarn add js-confetti
 ```
    <img src="https://github.com/ashish-greycube/help/assets/155966160/43e54710-6977-40a5-9339-2da83a85c633" alt="image" width="600">
 
@@ -16,10 +16,10 @@
 
 3. Build and start Bench
 ```sh
-   > bench build --app library_management
+   bench build --app library_management
 ```
 ```sh
-   > bench start
+   bench start
 ```
 4. Create Bundle file in:
 
@@ -34,7 +34,7 @@
 6. In page's .js file add bundle.js file:
 
 ```sh
-   > frappe.require(['library.bundle.js'() =>{}])
+   frappe.require(['library.bundle.js'() =>{}])
 ```
 Now, You can show the impact or styling of bundle.js file in your desk(page)!!
 
@@ -50,12 +50,12 @@ Now, You can show the impact or styling of bundle.js file in your desk(page)!!
 
 2. In .html file add template using jinja
 ```sh
-   > {%- extends "templates/web.html" -%}
+   {%- extends "templates/web.html" -%}
 ```
 3. Add bundle.js file in .html file using jinja
 ```sh
-   > {%- block script -%} <br>
-   {{ include_script('library.bundle.js') }} <br>
+   {%- block script -%}
+   {{ include_script('library.bundle.js') }}
    {%- endblock -%}
 ```
 
@@ -65,7 +65,7 @@ Now, You can show the impact or styling of bundle.js file in your web page !!
 
    Add bundle.js file in app's hooks.py file 
 ```sh
-   > web_include_js = ['library.bundle.js']
+   web_include_js = ['library.bundle.js']
 ```
 ### Assets bundling in bind files of web
 
@@ -89,9 +89,9 @@ Now, You can show the impact or styling of bundle.js file in your web page !!
   To resolve this problem you have to also include .js file
 
 ```sh
- > {%- block script -%} <br>
-   {{ include_script('myparty.js') }} <br>
-   {{ include_script('myparty.bundle.js') }} <br>
+   {%- block script -%}
+   {{ include_script('myparty.js') }}
+   {{ include_script('myparty.bundle.js') }}
    {%- endblock -%}
 ```
 
