@@ -50,7 +50,6 @@ Now, You can show the impact or styling of bundle.js file in your desk(page)!!
    > {%- extends "templates/web.html" -%}
 
 3. Add bundle.js file in .html file using jinja
-
    > {%- block script -%} <br>
    {{ include_script('library.bundle.js') }} <br>
    {%- endblock -%}
@@ -62,5 +61,34 @@ Now, You can show the impact or styling of bundle.js file in your web page !!
    Add bundle.js file in app's hooks.py file 
 
    > web_include_js = ['library.bundle.js']
+
+### Assets bundling in bind files of web
+
+- when you create same name files in www folder, they will bind with each-other automatically <br>
+  (e.g, myparty.html, myparty.py, myparty.js)
+
+- In myparty.py file, you have to define function:
+  
+ <img src="https://github.com/ashish-greycube/help/assets/155966160/59daee2c-ed2c-4cfa-88a9-61b9765ff7e3" alt="image" width=600>
+
+- In myparty.html file, you can directly use this function using jinja template
+
+<image src="https://github.com/ashish-greycube/help/assets/155966160/3c3e005e-000f-4bb3-bc93-e10060c3049d" alt="image" width=500>
+
+- In myparty.js file, you can directly apply js-script on myparty.html's tags & also use DOM manipulation on it.
+    - you can use frappe.ready(function(){..}) to trigger onload() events directly. 
+ 
+  Note: for using frappe methods in .js file, the template included in .html file must have 'frappe' keyword.  
+
+- If you add bundle.js file in myparty.html file then bindling between .html & .js will break!!<br>
+  To resolve this problem you have to also include .js file
+
+ > {%- block script -%} <br>
+   {{ include_script('myparty.js') }} <br>
+   {{ include_script('myparty.bundle.js') }} <br>
+   {%- endblock -%}
+ 
+
+
 
 
