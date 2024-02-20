@@ -7,7 +7,8 @@
 
 2. In terminal install any external javascript library in your app using yarn.
 ```sh
-   yarn add js-confetti
+   method:1] yarn add js-confetti
+   method:2] npm install anime.js
 ```
    <img src="https://github.com/ashish-greycube/help/assets/155966160/43e54710-6977-40a5-9339-2da83a85c633" alt="image" width="600">
 
