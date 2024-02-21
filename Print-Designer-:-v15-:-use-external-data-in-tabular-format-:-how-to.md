@@ -37,3 +37,5 @@ In **Text** field:
             {{tr_end}}
        {{table_end}}
 ```
+
+https://github.com/frappe/print_designer/pull/115
