@@ -10,7 +10,10 @@ pip3 install boto3 -U
 ```
 
 ###[A] to get AWS Key/AWS Secret
-1) go to security credentials
+
+1)https://aws.amazon.com/s3/
+ 
+go to security credentials
 ![image](https://github.com/ashish-greycube/help/assets/29812965/755a2d5d-85b5-4b4d-84b1-8ed4bfb614fc)
 2) create access key
 ![image](https://github.com/ashish-greycube/help/assets/29812965/4bab5a01-d86a-4cc6-b68c-0a5551134017)
