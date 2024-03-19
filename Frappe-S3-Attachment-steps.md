@@ -14,6 +14,22 @@ pip3 install boto3 -U
 1)https://aws.amazon.com/s3/
  
 go to security credentials
+![image](https://github.com/ashish-greycube/help/assets/29812965/5dfb76db-e6c0-4a21-9a58-708254f4c6e7)
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:*",
+                "s3-object-lambda:*"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
+```
 ![image](https://github.com/ashish-greycube/help/assets/29812965/755a2d5d-85b5-4b4d-84b1-8ed4bfb614fc)
 2) create access key
 ![image](https://github.com/ashish-greycube/help/assets/29812965/4bab5a01-d86a-4cc6-b68c-0a5551134017)
