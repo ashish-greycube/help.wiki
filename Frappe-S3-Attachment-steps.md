@@ -8,6 +8,8 @@ pip3 install python-magic -U
 pip3 install botocore -U
 pip3 install boto3 -U
 ```
+create bucket first and then generate access key for user
+also, put 2 public off at time of bucket creation
 
 ###[A] to get AWS Key/AWS Secret
 
