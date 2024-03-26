@@ -90,6 +90,10 @@ edit bucket policy
 	]
 }
 ```
+create access key for the user -- select Application running outside AWS
+![image](https://github.com/ashish-greycube/help/assets/29812965/d77ab77f-c810-4244-87f7-e3df5dbea8e1)
+
+
 
 
 
