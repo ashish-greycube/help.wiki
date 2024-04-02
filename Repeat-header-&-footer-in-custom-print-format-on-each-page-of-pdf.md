@@ -37,9 +37,9 @@
       <div class="letter-head-footer"> {{ footer }} </div>
     {% else %}
         <div>
-               <table>
-                <tr></tr>
-               </table>
+    <p class="text-right small page-number visible-pdf">
+        {{ _("Page {0} of {1}").format('<span class="page"></span>', '<span class="topage"></span>') }}
+    </p>
                </div>
  {% endif %}
 </div>
