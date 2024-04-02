@@ -15,7 +15,7 @@
 {%- from "templates/print_formats/standard_macros.html" import add_header, render_field, print_value, fieldmeta, get_width, get_align_class with context -%}
 
 {% if print_settings.repeat_header_footer %}
-    <div id="header-html" class="hidden-pdf">
+    <div id="header-html">
         {% if letter_head and not no_letterhead %}
             <div class="letter-head">{{ letter_head }}</div>
         {% else%}
@@ -32,7 +32,7 @@
 
 ```
 {% if print_settings.repeat_header_footer %}
-<div id="footer-html" class="visible-pdf">
+<div id="footer-html">
     {% if footer %}
     <div class="letter-head-footer"> {{ footer }} </div>
     {% endif %}
