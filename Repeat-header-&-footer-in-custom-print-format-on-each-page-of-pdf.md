@@ -42,5 +42,10 @@
 {% endif %}
 ```
 
+### For field data type- Text Editor
+```
+<div class="ql-snow">{{doc.terms}}</div>
+```
+
  
 
