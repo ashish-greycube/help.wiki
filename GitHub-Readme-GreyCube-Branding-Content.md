@@ -1,5 +1,8 @@
 Please copy the code and paste below the last section i.e. License
+
 ```
+<hr>
+
 #### Contact Us  
 
 <a href="https://greycube.in"><img src="https://greycube.in/files/greycube_logo09eade.jpg" width="250" height="auto"></a> <br>
@@ -14,6 +17,7 @@ Please copy the code and paste below the last section i.e. License
 <sub><img src="https://greycube.in/files/linkedin1.svg" width="20" height="18"> </sub> <a href="https://www.linkedin.com/company/greycube-technologies"> LinkedIn</a><br>
 <sub><img src="https://greycube.in/files/blog.svg" width="20" height="18"> </sub><a href="https://greycube.in/blog"> Blogs</a> </h5>
 ```
+<hr>
 
 #### Contact Us  
 
