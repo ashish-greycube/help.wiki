@@ -9,17 +9,22 @@
 Create python virtual environment
 ```
 $ virtualenv sp_api
-
 ```
+
 Activate virtualenv
 ```
 $ source sp_api/bin/activate
 ```
+
 Install all requirements 
 ```
 $ pip install -r requirements.txt
 ```
-To create new endpoint 
+
+To create new endpoint file
+
+`make_endpoint [-h] model_url`
+
 - give full path of make_endpoint
 - raw path of json file
 ```
