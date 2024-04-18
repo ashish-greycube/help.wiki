@@ -23,8 +23,6 @@ $ pip install -r requirements.txt
 
 To create new endpoint file
 
-`make_endpoint [-h] model_url`
-
 - give full path of make_endpoint
 - raw path of json file
 ```
