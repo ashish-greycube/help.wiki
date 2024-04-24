@@ -195,15 +195,15 @@ Notes:
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
 
-sudo apt install python3.8 python3.8-dev
-sudo apt install python3.8-venv
+sudo apt install python3.7 python3.7-dev
+sudo apt install python3.7-venv
 sudo apt install virtualenv
-virtualenv --python python3.8 env
+virtualenv --python python3.7 env
 
 nvm install 12.18.1
 nvm use 12.18.1
   
-bench init v12-bench --frappe-branch version-12 --python python3.8
+bench init v12-bench --frappe-branch version-12 --python python3.7
 ```
 
 
