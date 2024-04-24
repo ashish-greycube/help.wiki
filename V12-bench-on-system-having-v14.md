@@ -188,5 +188,22 @@ Notes:
    [Node-saas versions](https://github.com/sass/node-sass)
 ```
 
+
+#### Final Installation steps for version-12 bench
+
 ```
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
+
+sudo apt install python3.8 python3.8-dev
+sudo apt install python3.8-venv
+sudo apt install virtualenv
+virtualenv --python python3.8 env
+
+nvm install 12.18.1
+nvm use 12.18.1
+  
+bench init v12-bench –frappe-branch version-12 –python python3.8
+```
+
 
