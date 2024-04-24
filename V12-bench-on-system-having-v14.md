@@ -203,7 +203,7 @@ virtualenv --python python3.8 env
 nvm install 12.18.1
 nvm use 12.18.1
   
-bench init v12-bench –frappe-branch version-12 –python python3.8
+bench init v12-bench --frappe-branch version-12 --python python3.8
 ```
 
 
