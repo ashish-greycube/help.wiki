@@ -189,7 +189,7 @@ Notes:
 ```
 
 
-#### Final Installation steps for version-12 bench
+### Final Installation steps for version-12 bench
 
 ```
 sudo add-apt-repository ppa:deadsnakes/ppa
