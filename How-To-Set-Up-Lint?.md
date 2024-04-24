@@ -17,7 +17,7 @@ $ cd apps/frappe
 $ python -m pip install install pre-commit
 ```
 
-3. Install the git hook scripts
+4. Install the git hook scripts
 
 ```
 $ pre-commit install
@@ -27,7 +27,7 @@ $ pre-commit install
 
 This will configure a git pre-commit hook which will ensure that your changes pass bare-minimum style/correctness requirements for accepting the changes.
 
-4. When committing changes, the pre-commit tool automatically formats your code, detects errors, and correct them.
+5. When committing changes, the pre-commit tool automatically formats your code, detects errors, and correct them.
 
 ```
 git add .
