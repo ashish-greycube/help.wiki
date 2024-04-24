@@ -206,7 +206,7 @@ nvm use 12.18.1
 bench init v12-bench --frappe-branch version-12 --python python3.7
 
 source env/bin/activate
-pip install numpy==1.18.5
+pip install numpy==1.21.6
 deactivate
 
 bench get-app erpnext --branch version-12
