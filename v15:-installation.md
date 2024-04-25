@@ -197,7 +197,8 @@ sudo certbot certonly --standalone
 bench setup add-domain demo15.greycube.in --site demo15.greycube.in --ssl-certificate /etc/letsencrypt/live/demo15.greycube.in/fullchain.pem --ssl-certificate-key /etc/letsencrypt/live/demo15.greycube.in/privkey.pem
 ```
 
-```sh
+```sh 
+no
 sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
@@ -212,11 +213,15 @@ cd /home/frappe/frappe-bench \
   && sudo bench setup production frappe \
   && bench config dns_multitenant on \
   && bench setup nginx \
+  && bench setup socketio \
+  && bench setup supervisor \
+  && bench setup redis \
   && bench restart \
   && sudo supervisorctl restart all
 ```
 
-```sh
+```sh 
+no
 sudo nano /home/frappe/frappe-bench/config/supervisord.conf
 change this
 [program:frappe-bench-node-socketio]
