@@ -99,11 +99,6 @@ sudo wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wk
   && sudo chmod a+x /usr/bin/wk* \
   && sudo rm wkhtmltox_0.12.5-1.focal_amd64.deb
 ```
-
-```sh
-curl -fsSL https://code-server.dev/install.sh | sh
-```
-
 ```sh
 wget https://bootstrap.pypa.io/get-pip.py && python3.11 get-pip.py 
 ```
