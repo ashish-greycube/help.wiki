@@ -171,6 +171,9 @@ sudo apt-get update \
 ```sh
 chmod -R o+rx /home/frappe
 ```
+```sh
+sudo -H pip3 install frappe-bench
+```
 
 ```sh
 bench init frappe-bench --frappe-branch version-15 --python python3.11
