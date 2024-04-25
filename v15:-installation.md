@@ -28,7 +28,6 @@ sudo apt-get update \
   && apt-get install --yes --no-install-suggests --no-install-recommends \
   build-essential \
   git \
-  mariadb-client \
   libmariadb-dev \
   pv \
   ntp \
