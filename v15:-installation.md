@@ -101,7 +101,9 @@ sudo wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wk
 ```sh
 wget https://bootstrap.pypa.io/get-pip.py && python3.11 get-pip.py 
 ```
+Change the root password? [Y/n]: Y
 
+Put Y in all questions of mysql_secure_installation
 ```sh
 sudo apt update \
  && sudo apt install mariadb-server mariadb-client \
