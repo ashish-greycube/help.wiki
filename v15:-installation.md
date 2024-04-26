@@ -76,6 +76,7 @@ sudo add-apt-repository ppa:deadsnakes/ppa \
 ```
 
 ```sh
+??
 echo "deb http://security.ubuntu.com/ubuntu focal-security main" | sudo tee /etc/apt/sources.list.d/focal-security.list \
   && sudo apt-get update \
   && sudo apt-get install libssl1.1 \
@@ -198,7 +199,7 @@ bench setup add-domain demo15.greycube.in --site demo15.greycube.in --ssl-certif
 ```
 
 ```sh 
-no
+?no
 sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
@@ -221,7 +222,7 @@ cd /home/frappe/frappe-bench \
 ```
 
 ```sh 
-no
+?no
 sudo nano /home/frappe/frappe-bench/config/supervisord.conf
 change this
 [program:frappe-bench-node-socketio]
