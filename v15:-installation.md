@@ -231,13 +231,19 @@ sudo supervisorctl reload
 
 ```sh
 cd /home/frappe/frappe-bench
-sudo bench setup production frappe
 bench config dns_multitenant on
+sudo bench setup production frappe
+sudo supervisorctl restart all
+sudo supervisorctl reload
+
+
 bench setup nginx
 bench setup socketio
 bench setup supervisor
 bench setup redis
-sudo supervisorctl restart all
+sudo supervisorctl reload
+
+
 bench restart
 ```
 
