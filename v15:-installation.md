@@ -27,7 +27,7 @@ sudo apt-get update -y \
 ```sh
 # swap space as much as memory size. Check memory
 free -h
-sudo fallocate -l 4G /swapfile
+sudo fallocate -l 6G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
