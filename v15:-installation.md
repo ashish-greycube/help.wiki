@@ -40,6 +40,10 @@ vm.vfs_cache_pressure=50
 ```
 
 ```sh
+sudo apt-get install redis-server
+```
+
+```sh
 sudo apt-get update \
   && apt-get install --yes --no-install-suggests --no-install-recommends \
   build-essential \
@@ -100,6 +104,7 @@ echo "deb http://security.ubuntu.com/ubuntu focal-security main" | sudo tee /etc
 ```
 
 ```sh
+???
 sudo curl -fsSL https://packages.redis.io/gpg | gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg \
   && echo "deb [signed-by=/usr/share/keyrings/redis-archive-keyring.gpg] https://packages.redis.io/deb focal main" | tee /etc/apt/sources.list.d/redis.list \
   && apt-get update \
