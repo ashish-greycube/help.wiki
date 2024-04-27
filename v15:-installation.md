@@ -141,9 +141,13 @@ sudo nano /etc/mysql/my.cnf
 character-set-client-handshake = FALSE
 character-set-server = utf8mb4
 collation-server = utf8mb4_unicode_ci
+innodb_log_file_size = 2G
+innodb_log_buffer_size = 512M
+innodb_strict_mode=0
 
 [mysql]
 default-character-set = utf8mb4
+max_allowed_packet = 2G
 ```
 
 ```sh
