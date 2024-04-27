@@ -232,10 +232,14 @@ sudo supervisorctl reload
 ```sh
 cd /home/frappe/frappe-bench
 bench config dns_multitenant on
+
 sudo bench setup production frappe
 sudo supervisorctl restart all
 sudo supervisorctl reload
 
+sudo bench setup production frappe
+sudo supervisorctl restart all
+sudo supervisorctl reload
 
 bench setup nginx
 bench setup socketio
