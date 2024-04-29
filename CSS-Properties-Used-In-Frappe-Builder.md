@@ -79,7 +79,7 @@ dimension {
 
 position {
 
-	positon: static;   //auto in frappe builder
+	positon: static;   //auto in frappe builder, relative, absolute, sticky, fixed
 
 }
 
