@@ -214,7 +214,7 @@ bench setup add-domain demo15.greycube.in --site demo15.greycube.in --ssl-certif
 
 ```sh 
 ?no
-sudo nano /etc/supervisor/supervisord.conf
+sudo nano /etc/supervisor/supervisor.conf
 
 chmod=0760
 chown=frappe:frappe
