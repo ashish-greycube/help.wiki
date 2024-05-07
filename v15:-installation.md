@@ -201,7 +201,9 @@ cd frappe-bench/
 ```
 
 ```sh
- bench get-app erpnext --branch version-15
+bench get-app erpnext --branch version-15
+```
+```sh
 bench new-site demo15.greycube.in --db-name demo15 --install-app erpnext
 ```
 
