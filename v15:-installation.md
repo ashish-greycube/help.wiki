@@ -214,7 +214,7 @@ bench setup add-domain demo15.greycube.in --site demo15.greycube.in --ssl-certif
 
 ```sh 
 ?no
-sudo nano /etc/supervisor/supervisor.conf
+sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
 chown=frappe:frappe
@@ -247,7 +247,7 @@ bench restart
 
 ```sh 
 ?no
-sudo nano /home/frappe/frappe-bench/config/supervisord.conf
+sudo nano /home/frappe/frappe-bench/config/supervisor.conf
 change this
 [program:frappe-bench-node-socketio]
 command=/usr/bin/node /home/frappe/frappe-bench/apps/frappe/socketio.js
