@@ -201,7 +201,8 @@ cd frappe-bench/
 ```
 
 ```sh
-bench new-site demo15.greycube.in --db-name demo15
+ bench get-app erpnext --branch version-15
+bench new-site demo15.greycube.in --db-name demo15 --install-app erpnext
 ```
 
 ```sh
@@ -257,7 +258,7 @@ command=/home/frappe/.nvm/versions/node/v18.16.0/bin/node /home/frappe/frappe-be
 ```
 
 ```sh
- bench get-app erpnext --branch version-15
+
  bench get-app https://github.com/frappe/payments --branch version-15
  bench get-app https://github.com/frappe/hrms --branch version-15
  bench get-app https://github.com/frappe/print_designer
