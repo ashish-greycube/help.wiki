@@ -1,3 +1,5 @@
+login with frappe user
+
 ```
 sudo -v ; curl https://rclone.org/install.sh | sudo bash
 ```
@@ -10,7 +12,7 @@ No remotes found, make a new one? <br>
 n/s/q> n
 
 Enter name for new remote.<br>
-name> etqansoft_backup_server_contabo_s3
+name> xxxxx_backup_server_contabo_s3 
 
 Option Storage.<br>
 Storage> s3
