@@ -200,7 +200,7 @@ log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
 sudo nano /usr/lib/python3/dist-packages/OpenSSL/crypto.py
 ```
 
-ctrl+shift+- 1573 <-- comment out
+ctrl+shift+- 1573  <-- comment out <--- not required
 
 ```
 sudo rm -rf /usr/lib/python3/dist-packages/OpenSSL
