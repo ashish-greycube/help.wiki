@@ -24,7 +24,7 @@
 
 #### replacing values from string
 {{ doc.address_display|replace('`<br>`', ' ') }} <br>
-{{ dec|replace('<div>', '')|replace('</div>', '')|replace('<p>', '')|replace('</p>', '') }} 
+{{ dec|replace('`<div>`', '')|replace('`</div>`', '')|replace('`<p>`', '')|replace('`</p>`', '') }} 
 
 #### append data into list
 {% set hsn_code = [] %} <br>
