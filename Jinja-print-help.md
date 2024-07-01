@@ -1,50 +1,74 @@
 #### for get length
+```
 {{ products | length }} <br>
 {% if products | length > 1 %}
+```
 
 #### set precision 3 to float
+```
 {{ " %.3f " | format(sof.vessel_stay_hours) }}
+```
 
 #### format date
+```
 {{ frappe.utils.get_datetime(doc.transaction_date).strftime('%d %b %Y') }} <br>
+```
 [https://support.sendwithus.com/jinja/jinja_time/#datetime-format](https://support.sendwithus.com/jinja/jinja_time/#datetime-format)
 
 #### calculate day difference between 2 dates
+```
 {% set days = frappe.utils.time_diff_in_seconds(doc.schedule_date,doc.transaction_date) %} <br>
                 {% set delivery = days / (3600 * 24) %} <br>
 		{{ ' %0.0f ' % delivery | float }}  
+```
 
 #### get currency symbol of currency field of doc
+```
 {{ frappe.utils.fmt_money(doc.ctc, currency=doc.salary_currency )}}
+```
+
 ##### get company default currency
+```
 {{ frappe.format(doc.ctc, {'fieldtype': 'Currency'}) }}
+```
 
 #### to convert amount into words
+```
 {{ frappe.utils.money_in_words(doc.ctc, cur) }})
+```
 
 #### replacing values from string
+```
 {{ doc.address_display|replace('`<br>`', ' ') }} <br>
 {{ dec|replace('`<div>`', '')|replace('`</div>`', '')|replace('`<p>`', '')|replace('`</p>`', '') }} 
+```
 
 #### append data into list
+```
 {% set hsn_code = [] %} <br>
 		{% if items | length > 0 %} <br>
 		{% for item in items %} <br>
 		 {{ hsn_code.append(item.gst_hsn_code) or '' }} <br>
 		{% endfor %}  <br>	
         {% endif %}
+```
 
 #### make unique list
+```
 {% set unique_code = hsn_code|unique|list %}
-
+```
 #### join in list
+```
 {% set dec = description |join(', ') %}
+```
 
 #### split string
+```
 {% set a = (doc.custom_cargo_sub_type_of_invoice).split("-") %} 
+```
 
 #### for add suffixes in date
-
+```
 {% set suffixes = [ "th", "st", "nd", "rd", "th", "th", "th", "th", "th", "th", 
        "th", "th", "th", "th", "th", "th", "th", "th", "th", "th",
        "th", "st", "nd", "rd", "th", "th", "th", "th", "th", "th",
@@ -52,8 +76,10 @@
        
 {% set d = frappe.utils.get_datetime(doc.date_of_joining).strftime('%d') | int %} <br>
 {{frappe.utils.get_datetime(doc.date_of_joining).strftime('%d{} %b %Y').format(suffixes[d])}} <br>
+```
 
 #### set global variable
+```
   {% set ns = namespace(all_custom_hsn='') %} <br>      
 {% for item in doc.items %} <br>
  {% if item.custom_hsn %} <br>
@@ -65,4 +91,37 @@
  {% endif %} <br>
 {% endfor %} <br>
 {{ns.all_custom_hsn}}
+```
 
+## HTML for Print Format
+
+#### set width of column 
+
+```
+<table class="table table-bordered" style="table-layout: fixed;">
+    <thead>
+        <tr>
+            <th style="width: 5%">Sr</th>
+            <th style="width: 25%">Fieldname</th>
+            <th style="width: 20%">Type</th>
+            <th style="width: 25%">Label</th>
+            <th style="width: 25%">Options</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+        <tr >
+            <td>1</td>
+            <td class="danger" title="Mandatory"><code>description</code></td>
+            <td >
+                Text Editor</td>
+            <td >
+                Description
+                
+            </td>
+            <td></td>
+        </tr>
+        
+    </tbody>
+</table>
+```
