@@ -39,8 +39,8 @@
 
 #### replacing values from string
 ```
-{{ doc.address_display|replace('`<br>`', ' ') }} <br>
-{{ dec|replace('`<div class=\"ql-editor read-mode\">`', '')|replace('`<div>`', '')|replace('`</div>`', '')|replace('`<p>`', '')|replace('`</p>`', '') }} 
+{{ doc.address_display|replace('<br>', ' ') }} <br>
+{{ dec|replace('<div class=\"ql-editor read-mode\">', '')|replace('<div>', '')|replace('</div>', '')|replace('<p>', '')|replace('</p>', '') }} 
 ```
 
 #### append data into list
