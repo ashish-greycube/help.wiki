@@ -78,7 +78,7 @@ sudo apt-get install redis-server
 sudo apt install curl
 curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
 source ~/.profile
-nvm install node
+nvm install 16
 
 sudo apt-get install npm
 sudo npm install -g yarn
