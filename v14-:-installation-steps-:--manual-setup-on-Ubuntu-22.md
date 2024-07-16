@@ -83,22 +83,6 @@ nvm install 16
 sudo apt-get install npm
 sudo npm install -g yarn
 
-
-sudo apt-get remove wkhtmltopdf
-cd /tmp
-wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb
-sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb
-sudo apt-get install xfonts-75dpi
-wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.focal_amd64.deb
-sudo dpkg -i wkhtmltox_0.12.5-1.focal_amd64.deb 
-[note: if this command gives error then run below command first and then run this]
-sudo apt --fix-broken install
-sudo cp /usr/local/bin/wkhtmlto* /usr/bin/
-sudo chmod a+x /usr/bin/wk*
-cd ..
-wkhtmltopdf -V
-
-
 sudo apt-get install xvfb libfontconfig
 
 
@@ -109,6 +93,21 @@ logout and login of frappe user
 bench init --frappe-branch version-14 frappe-bench
 cd frappe-bench/
 chmod -R o+rx /home/frappe/
+
+
+```sh
+sudo apt-get remove wkhtmltopdf
+cd /tmp
+wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb
+sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb
+sudo apt-get install xfonts-75dpi
+wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.focal_amd64.deb
+sudo dpkg -i wkhtmltox_0.12.5-1.focal_amd64.deb
+sudo cp /usr/local/bin/wkhtmlto* /usr/bin/
+sudo chmod a+x /usr/bin/wk*
+cd ..
+wkhtmltopdf -V
+```
 
 bench get-app --branch version-14 erpnext
 bench get-app payments --branch version-14
