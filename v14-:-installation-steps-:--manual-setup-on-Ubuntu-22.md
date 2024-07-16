@@ -86,7 +86,7 @@ sudo npm install -g yarn
 sudo apt-get install xvfb libfontconfig
 
 
-sudo -H pip3 install -I frappe-bench
+sudo -H pip3 install frappe-bench==5.10.1
 
 logout and login of frappe user
 
