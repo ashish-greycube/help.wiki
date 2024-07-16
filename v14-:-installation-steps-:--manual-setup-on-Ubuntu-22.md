@@ -95,7 +95,7 @@ cd frappe-bench/
 chmod -R o+rx /home/frappe/
 
 
-```sh
+
 sudo apt-get remove wkhtmltopdf
 cd /tmp
 wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb
@@ -107,7 +107,7 @@ sudo cp /usr/local/bin/wkhtmlto* /usr/bin/
 sudo chmod a+x /usr/bin/wk*
 cd ..
 wkhtmltopdf -V
-```
+
 
 bench get-app --branch version-14 erpnext
 bench get-app payments --branch version-14
