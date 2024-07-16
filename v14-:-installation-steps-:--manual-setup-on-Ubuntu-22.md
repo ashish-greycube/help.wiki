@@ -123,7 +123,14 @@ bench --site site1.local set-maintenance-mode off
 
 
 sudo bench setup production frappe
+
 -----------not required---
+if fail2ban error in above
+sudo apt install fail2ban nginx supervisor
+sudo bench setup production frappe
+or manual steps at [link](https://cloud.erpgulf.com/blog/blogs/erpnext-version-14-install-in-production-mode-nginx-supervirso-gunicorn)
+
+
 sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
