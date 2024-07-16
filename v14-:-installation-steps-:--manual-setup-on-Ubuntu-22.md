@@ -35,11 +35,11 @@ sudo apt-get upgrade -y
 
 
 ```ssh
-sudo apt-get install git
-sudo apt-get install python3-dev
-sudo apt-get install python3-setuptools python3-pip
-sudo apt-get install virtualenv
-sudo apt install python3.10-venv
+sudo apt-get install git -y
+sudo apt-get install python3-dev -y
+sudo apt-get install python3-setuptools python3-pip -y
+sudo apt-get install virtualenv -y
+sudo apt install python3.10-venv -y
 ```
 
 ```ssh
