@@ -211,7 +211,7 @@ bench get-app erpnext https://github.com/frappe/erpnext --branch version-12
 ```
 
 ```sh
-bench new-site sscar.greycube.in --admin-password admin@123
+bench new-site test.greycube.in --admin-password xyz
 ```
 
 ```sh
