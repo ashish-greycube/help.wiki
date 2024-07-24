@@ -1,5 +1,5 @@
 ### Case 1 :
-filter conditions are from one doctype 
+filter conditions are from only one doctype 
 
 i.e doctype: Stock Entry <br>
     field : item_code <br>
