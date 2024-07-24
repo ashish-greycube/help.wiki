@@ -5,7 +5,7 @@ i.e doctype: Stock Entry <br>
     field : item_code <br>
     conditions: is_stock_item = 1 & is_customer_provided_item = 1 <br>
 
-**Solution :** 
+**Solution 1 :** 
 
 stock_entry.js
 ```sh
@@ -31,6 +31,19 @@ frappe.ui.form.on("Stock Entry", {
     }
 })
 ```
+**Solution 2 :**
+```sh
+    refresh: function(frm) {
+        frm.fields_dict['boq_items_cf'].grid.get_field('item_code').get_query = function(doc, cdt, cdn) {
+            var child = locals[cdt][cdn];
+            return {    
+                filters:[
+                    ['Item', 'item_group', '=', child.item_group]
+                ]
+            };
+        };        
+    },
+```
 
 ### Case 2 :
 
@@ -40,7 +53,7 @@ i.e doctype : Rake Dispatch <br>
     field : grade <br>
     condition: show list of commidity which is mentioned in vessel's child table <br>
 
-**Solution :**
+**Solution 1 :**
 
 rake_dispatch.js
 
@@ -76,4 +89,102 @@ def get_unique_grade_list(doctype, txt, searchfield, start, page_len, filters):
 		fields=["distinct grade"],
 		as_list=1,
 	)
+```
+**Solution 2 :**
+
+after set query, if do not able to filter values then..
+
+journal_entry.js
+
+```sh
+frappe.ui.form.on("Journal Entry", {
+  onload: function (frm) {
+    frm.set_query("party", "accounts", function (doc, cdt, cdn) {
+      let query = "",
+        party_type = locals[cdt][cdn]["party_type"];
+      if (party_type == "Customer")
+        query = "happay.api.customer_query";
+      else if (party_type == "Supplier")
+        query = "happay.api.supplier_query";
+      return {
+        query: query,
+        filters: {
+          company: frm.doc.company,
+        },
+      };
+    });
+  },
+});
+```
+
+journal_entry.py
+```sh
+@frappe.whitelist()
+@frappe.validate_and_sanitize_search_inputs
+def supplier_query(doctype, txt, searchfield, start, page_len, filters, as_dict=False):
+	doctype = "Supplier"
+	supp_master_name = frappe.defaults.get_user_default("supp_master_name")
+
+	fields = ["name"]
+	if supp_master_name != "Supplier Name":
+		fields.append("supplier_name")
+
+	fields = get_fields(doctype, fields)
+
+	return frappe.db.sql(
+		"""select {field} from `tabSupplier`
+		where docstatus < 2
+			and ({key} like %(txt)s
+			or supplier_name like %(txt)s) and disabled=0
+			and (on_hold = 0 or (on_hold = 1 and CURRENT_DATE > release_date))
+			{mcond}
+		order by
+			(case when locate(%(_txt)s, name) > 0 then locate(%(_txt)s, name) else 99999 end),
+			(case when locate(%(_txt)s, supplier_name) > 0 then locate(%(_txt)s, supplier_name) else 99999 end),
+			idx desc,
+			name, supplier_name
+		limit %(page_len)s offset %(start)s""".format(
+			**{"field": ", ".join(fields), "key": searchfield, "mcond": get_match_cond(doctype)}
+		),
+		{"txt": "%%%s%%" % txt, "_txt": txt.replace("%", ""), "start": start, "page_len": page_len},
+		as_dict=as_dict,
+	)
+
+@frappe.whitelist()
+@frappe.validate_and_sanitize_search_inputs
+def customer_query(doctype, txt, searchfield, start, page_len, filters, as_dict=False):
+	doctype = "Customer"
+	conditions = []
+	cust_master_name = frappe.defaults.get_user_default("cust_master_name")
+
+	fields = ["name"]
+	if cust_master_name != "Customer Name":
+		fields.append("customer_name")
+
+	fields = get_fields(doctype, fields)
+	searchfields = frappe.get_meta(doctype).get_search_fields()
+	searchfields = " or ".join(field + " like %(txt)s" for field in searchfields)
+
+	return frappe.db.sql(
+		"""select {fields} from `tabCustomer`
+		where docstatus < 2
+			and ({scond}) and disabled=0
+			{fcond} {mcond}
+		order by
+			(case when locate(%(_txt)s, name) > 0 then locate(%(_txt)s, name) else 99999 end),
+			(case when locate(%(_txt)s, customer_name) > 0 then locate(%(_txt)s, customer_name) else 99999 end),
+			idx desc,
+			name, customer_name
+		limit %(page_len)s offset %(start)s""".format(
+			**{
+				"fields": ", ".join(fields),
+				"scond": searchfields,
+				"mcond": get_match_cond(doctype),
+				"fcond": get_filters_cond(doctype, filters, conditions).replace("%", "%%"),
+			}
+		),
+		{"txt": "%%%s%%" % txt, "_txt": txt.replace("%", ""), "start": start, "page_len": page_len},
+		as_dict=as_dict,
+	)
+
 ```
