@@ -135,3 +135,11 @@
         padding: 3px !important;
 }
 ```
+
+## In Email Template add border in table
+
+#### set border style in tr, td, th tag
+
+```
+style="border: 1px solid #000;"
+```
