@@ -1,3 +1,7 @@
+### Note :
+
+1. filter from direct doctype and filter from coding(set query from js file) are not working together.
+
 ### Case 1 :
 filter conditions are from only one doctype 
 
