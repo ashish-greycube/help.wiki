@@ -92,6 +92,32 @@
 {% endfor %} <br>
 {{ns.all_custom_hsn}}
 ```
+#### use python function in jinja
+
+##### .py file
+
+```
+def get_vessel_grade_details(vessel_name):
+    grade_list=frappe.db.get_all('Vessel Details', filters={'parent': vessel_name},fields=['grade'])
+    print('grade_list',grade_list)
+    if grade_list:
+        return ', '.join( ele.grade for ele in grade_list)
+    else:
+        return ''
+```
+##### in hooks.py file
+
+```
+jinja = {
+    "methods": [
+        "kict.api.get_vessel_grade_details"]
+}
+```
+##### jinja
+```
+{{get_vessel_grade_details(doc.vessel_name)}}
+```
+
 
 ## HTML for Print Format
 
