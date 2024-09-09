@@ -8,6 +8,11 @@
 ```
 {{ " %.3f " | format(sof.vessel_stay_hours) }}
 ```
+#### calculating sum
+
+```
+{{doc.items|sum(attribute='discount_percentage')}}
+```
 
 #### format date
 ```
