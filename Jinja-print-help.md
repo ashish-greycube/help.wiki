@@ -14,6 +14,17 @@
 {{doc.items|sum(attribute='discount_percentage')}}
 ```
 
+#### sum of multiplication in child table
+
+```
+{% set td = namespace(total_discount=0) %}  
+{% for item in doc.items %}
+{% set td.total_discount = td.total_discount+(item.qty * item.discount_amount) %}
+{% endfor %}
+{{td.total_discount}}
+```
+note: sum element must be int or float
+
 #### format date
 ```
 {{ frappe.utils.get_datetime(doc.transaction_date).strftime('%d %b %Y') }} <br>
