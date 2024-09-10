@@ -175,6 +175,11 @@ jinja = {
 style="border: 1px solid #000;"
 ```
 
+### For field data type- Text Editor
+```
+<div class="ql-snow">{{doc.terms}}</div>
+```
+
 ## In pdf, table data cuts across page
 
 #### solution: use
