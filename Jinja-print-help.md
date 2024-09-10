@@ -174,3 +174,22 @@ jinja = {
 ```
 style="border: 1px solid #000;"
 ```
+
+## In pdf, table data cuts across page
+
+#### solution: use
+
+```
+<table class="ql-snow">
+```
+Before:
+
+<img src="https://github.com/user-attachments/assets/835e0308-8cc8-4fe1-8fc0-2030eb514714" width=50% height=20%>
+
+<hr>
+
+After:
+
+<img src="https://github.com/user-attachments/assets/e141cb1c-527a-444b-9457-d8d3dbc9406f" width=50% height=20%>
+
+
