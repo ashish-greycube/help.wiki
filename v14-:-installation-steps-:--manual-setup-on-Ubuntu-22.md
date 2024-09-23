@@ -80,9 +80,14 @@ cd /home/frappe/
 sudo apt-get install redis-server
 
 sudo apt install curl
-curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
-source ~/.profile
-nvm install 16
+export NVM_DIR="/home/frappe/.nvm"
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash \
+  && source ~/.profile \
+  && nvm install 14.21.3 \
+  && nvm use v14.21.3 \
+  && nvm alias default v14.21.3 \
+  && nvm cache clear  \
+  && . "/home/frappe/.nvm/nvm.sh"
 
 sudo apt-get install npm
 sudo npm install -g yarn
@@ -134,7 +139,11 @@ sudo apt install fail2ban nginx supervisor
 sudo bench setup production frappe
 or manual steps at [link](https://cloud.erpgulf.com/blog/blogs/erpnext-version-14-install-in-production-mode-nginx-supervirso-gunicorn)
 
+--------------------------------
 
+sudo bench setup production frappe
+
+-----------not required---
 sudo nano /etc/supervisor/supervisord.conf
 
 chmod=0760
