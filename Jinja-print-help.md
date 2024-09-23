@@ -208,4 +208,49 @@ After:
 
 <img src="https://github.com/user-attachments/assets/e141cb1c-527a-444b-9457-d8d3dbc9406f" width=50% height=20%>
 
+<hr>
+
+## How to generate QR code in Print Format
+
+```
+{% if not doc.irn %}
+	<div class="text-center no-preview-available">
+		Please generate an e-Invoice to preview it.
+	</div>
+{% else %}
+	{% set e_invoice_log = frappe.db.get_value(
+		"e-Invoice Log", doc.irn, ("invoice_data", "signed_qr_code"), as_dict=True
+	) %}
+	{% if not e_invoice_log %}
+		<div class="text-center no-preview-available">
+			The e-Invoice Log linked to this Sales Invoice could not be found.
+		</div>
+	{% else %}
+		{% if not e_invoice_log.invoice_data %}
+		<div class="text-center no-preview-available">
+			Invoice Data is not available in the e-Invoice Log linked to this invoice.
+		</div>
+		{% else %}
+		{%- set invoice_data = _dict(json.loads(e_invoice_log.invoice_data)) -%}
+		<div class="row section-break info-section">
+			<div class="col-xs-8 column-break">
+				{%
+					set transaction_details = {
+						"IRN": invoice_data.Irn,
+						"Ack. No.": invoice_data.AckNo,
+						"Ack. Date": frappe.utils.format_datetime(
+							invoice_data.AckDt, "dd/MM/yyyy hh:mm:ss"
+						),
+					}
+				%}
+			</div>
+			<div class="col-xs-4 column-break text-right">
+				{{ web_block('e-Invoice QR', values={'e_invoice_qr_text': e_invoice_log.signed_qr_code }) or '' }}	
+			</div>
+		</div>
+		{% endif %}
+	{% endif %}
+{% endif %}
+
+```
 
