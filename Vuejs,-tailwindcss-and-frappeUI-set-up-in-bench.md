@@ -62,6 +62,10 @@ Ref- https://youtu.be/Ik-Y6zN3Bkw?list=PLQGFK8RiEPSII8N7iwhjqrPTQXq1T42Jl&t=2294
 
 ### Using Doppio:
 
+```
+bench get-app https://github.com/NagariaHussain/doppio
+```
+
 ref: https://github.com/NagariaHussain/doppio?tab=readme-ov-file#doppio
 
 #### 1. Create Custom new-app:
