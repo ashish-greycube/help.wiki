@@ -177,6 +177,7 @@ const table_fields = [
 let dialog = undefined
     const dialog_field = []
 
+let bill_to_field
 let table_item_field
 
 table_item_field = {
@@ -193,6 +194,8 @@ table_item_field = {
                 },
                 fields: table_fields
             }
+
+dialog_field.push(bill_to_field)
 dialog_field.push(table_item_field)
 
 dialog = new frappe.ui.Dialog({
