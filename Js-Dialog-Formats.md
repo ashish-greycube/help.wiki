@@ -78,3 +78,44 @@ const dialog = new frappe.ui.Dialog({
 	})
         dialog.show()
 ```
+
+#### Type - 2
+```sh
+let dialog = undefined
+const dialog_field = []
+
+let cargo_item_field
+let bill_to_field
+let total_tonnage_field
+let table_item_field
+
+total_tonnage_field={
+      fieldtype: "Data",
+      fieldname: "total_tonnage_field",
+      label: __("Total Tonnage"),
+      hidden:1
+    }
+
+cargo_item_field={
+      fieldtype: "Data",
+      fieldname: "cargo_item_field",
+      label: __("Cargo Item")
+    }
+if(unique_customer.length == 1){
+  bill_to_field={
+      fieldtype: "Data",
+      fieldname: "bill_to_field",
+      label: __("Bill To"),
+      default: unique_customer[0],
+      reqd: 1,
+    }
+ }
+dialog_field.push(bill_to_field)
+dialog_field.push(cargo_item_field)
+dialog_field.push(total_tonnage_field)
+dialog_field.push({
+   fieldtype: "Section Break",
+   fieldname: "section_break_1",
+})
+dialog_field.push(table_item_field)
+```
