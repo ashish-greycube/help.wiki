@@ -145,3 +145,119 @@ dialog = new frappe.ui.Dialog({
             })
             dialog.show()
 ```
+#### Create child table in Dialog box
+```sh
+
+const table_fields = [
+        {
+            fieldtype: "Link",
+            fieldname: "item",
+            options: "Item",
+            label: __("Item"),
+            read_only: 1,
+            in_list_view: 1,
+            columns: 2
+        },
+        {
+            fieldtype: "Int",
+            fieldname: "from_days",
+            label: __("From Days"),
+            read_only: 1,
+            in_list_view: 1
+        },
+        {
+            fieldtype: "Int",
+            fieldname: "to_days",
+            label: __("To Days"),
+            read_only: 1,
+            in_list_view: 1
+        }
+    ];
+
+let dialog = undefined
+    const dialog_field = []
+
+let table_item_field
+
+table_item_field = {
+                label: "Chargeable Storage Charges Slots Details",
+                fieldname: "chargeable_storage_charges_slots_details",
+                fieldtype: "Table",
+                cannot_add_rows: true,
+                cannot_delete_rows: true,
+                in_place_edit: false,
+                reqd: 1,
+                data: [],
+                get_data: () => {
+                    return [];
+                },
+                fields: table_fields
+            }
+dialog_field.push(table_item_field)
+
+dialog = new frappe.ui.Dialog({
+                title: __("Enter Details for Storage Charges"),
+                fields: dialog_field,
+                primary_action_label: 'Create Sales Invoice',
+                primary_action: function (values) {
+                    frappe.call({
+                        method: "kict.kict.doctype.vessel.vessel.create_sales_invoice_for_storage_charges_from_vessel",
+                        args: {
+                            "source_name": frm.doc.name,
+                            "target_doc": undefined,
+                            "cargo_item_field":values.cargo_item_field,
+                            "customer_name_field": values.customer_name_field,
+                            "total_tonnage_field":values.total_tonnage_field
+                        },
+                        callback: function (response) {
+                            if (response.message) {
+                                frappe.open_in_new_tab = true;
+                                frappe.set_route("Form", "Sales Invoice", response.message)
+                            }
+                        }
+                    });
+                    dialog.hide();                    
+                }
+            })
+            dialog.show()
+```
+If you want to fill Dialog box's child table on change of any field :
+```sh
+bill_to_field={
+                    fieldtype: "Select",
+                    fieldname: "bill_to_field",
+                    label: __("Bill To"),
+                    options: unique_customer,
+                    reqd: 1,
+                    onchange : function(){
+                        console.log("-==-==")
+                        let bill_to_field = dialog.get_field("bill_to_field")
+                        for(record of vessel_details){
+                            if(record.customer_name == bill_to_field.value){
+                                dialog.set_value("cargo_item_field",record.item)
+                                dialog.set_value("total_tonnage_field",record.tonnage_mt)
+                            }
+                        }
+                        frappe.call({
+                            method: "kict.kict.doctype.vessel.vessel.get_items_from_customer_for_storage_charges",
+                            args: {
+                                customer: bill_to_field.value
+                            },
+                            callback: function (r) {
+                                console.log(r.message,"--")
+                                let item_list = r.message
+                                let dialog_items = dialog.fields_dict.chargeable_storage_charges_slots_details;
+                                dialog_items.df.data = []
+                                dialog_items.grid.refresh();
+                                if (item_list.length > 0){
+                                    item_list.forEach(element => {
+                                        dialog_items.df.data.push(element);
+                                        dialog_items.grid.refresh();
+                                    });
+                                } 
+                                dialog_items.grid.refresh()                               
+                            }
+                        })
+                    }
+                }
+```
