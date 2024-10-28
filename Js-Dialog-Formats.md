@@ -118,4 +118,30 @@ dialog_field.push({
    fieldname: "section_break_1",
 })
 dialog_field.push(table_item_field)
+
+dialog = new frappe.ui.Dialog({
+                title: __("Enter Details for Storage Charges"),
+                fields: dialog_field,
+                primary_action_label: 'Create Sales Invoice',
+                primary_action: function (values) {
+                    frappe.call({
+                        method: "kict.kict.doctype.vessel.vessel.create_sales_invoice_for_storage_charges_from_vessel",
+                        args: {
+                            "source_name": frm.doc.name,
+                            "target_doc": undefined,
+                            "cargo_item_field":values.cargo_item_field,
+                            "customer_name_field": values.customer_name_field,
+                            "total_tonnage_field":values.total_tonnage_field
+                        },
+                        callback: function (response) {
+                            if (response.message) {
+                                frappe.open_in_new_tab = true;
+                                frappe.set_route("Form", "Sales Invoice", response.message)
+                            }
+                        }
+                    });
+                    dialog.hide();                    
+                }
+            })
+            dialog.show()
 ```
