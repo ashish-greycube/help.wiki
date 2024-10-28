@@ -72,27 +72,9 @@ const dialog = new frappe.ui.Dialog({
 					to_be_paid_total=to_be_paid_total-a.to_be_allocated
 				}
 			}
-			
-			let user_paid_amount = values.total_amount
-
-			if (user_paid_amount == 0 || user_paid_amount > frm.doc.outstanding_amount) {
-				var msg = __("Incorrect Paid Amount: {0}", [user_paid_amount])
-				frappe.throw(msg);
-			}
-			frappe.call({
-
-				method: "siwar_chocolate.siwar_chocolate.doctype.client_request_ct.client_request_ct.update_payment_entry",
-				args: {
-					"pe_to_be_used": pe_to_be_used,
-					"dt": cur_frm.doc.doctype,
-					"dn": cur_frm.doc.name,
-				},
-				callback: function (response) {
-					console.log('response', response)
-				}
-			});
 			// close the dialog box
 			dialog.hide();
 		},
 	})
+        dialog.show()
 ```
