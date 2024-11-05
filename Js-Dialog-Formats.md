@@ -40,6 +40,7 @@ const dialog = new frappe.ui.Dialog({
 					return data;
 				},
 				fields: table_fields,
+                                // display_depends_on condition for dialog box field
                                 depends_on: "eval:doc.storage_charges_type=='Actual Storage Days'"
 			},
 			{
