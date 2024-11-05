@@ -39,7 +39,8 @@ const dialog = new frappe.ui.Dialog({
 				get_data: () => {
 					return data;
 				},
-				fields: table_fields
+				fields: table_fields,
+                                depends_on: "eval:doc.storage_charges_type=='Actual Storage Days'"
 			},
 			{
 				label: 'Total Amount',
