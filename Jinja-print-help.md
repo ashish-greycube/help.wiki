@@ -177,6 +177,10 @@ jinja = {
         padding: 3px !important;
 }
 ```
+```
+<div class="page-break"></div>
+```
+
 
 ## In Email Template add border in table
 
