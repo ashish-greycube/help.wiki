@@ -227,6 +227,7 @@ dialog = new frappe.ui.Dialog({
             dialog.show()
 ```
 If you want to fill Dialog box's child table on change of any field :
+.df.data.push  OR add_new_row
 ```sh
 bill_to_field={
                     fieldtype: "Select",
