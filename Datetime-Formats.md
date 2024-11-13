@@ -24,7 +24,7 @@ today_date = getdate(nowdate()) # 2024-11-11 <class 'datetime.date'>
 
 ### Javascript
 
-Get first day of current month and last day of current month
+Get first and last day of current month
 ```sh
 frappe.datetime.month_start()
 frappe.datetime.month_end()
