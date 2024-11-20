@@ -1,3 +1,8 @@
+#### get current url
+```
+{{frappe.get_url()}}
+```
+
 #### for get length
 ```
 {{ products | length }} <br>
