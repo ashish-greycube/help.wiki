@@ -94,6 +94,26 @@ def get_unique_grade_list(doctype, txt, searchfield, start, page_len, filters):
 		as_list=1,
 	)
 ```
+
+or
+
+```sh
+@frappe.whitelist()
+@frappe.validate_and_sanitize_search_inputs
+def get_civil_employee(doctype, txt, searchfield, start, page_len, filters):
+	employee = frappe.db.get_all("Employee", filters={"status":"Active"}, fields=["name", "custom_contract_type"])
+
+	civil_employees = []
+	for emp in employee:
+		contract_type = frappe.db.get_value("Contract Type ST", emp.custom_contract_type, "contract")
+		if contract_type == "Civil":
+			employee_name = (emp.get('name'),)
+			civil_employees.append(employee_name)
+		else:
+			continue
+		
+	return civil_employees
+```
 **Solution 2 :**
 
 after set query, if do not able to filter values then..
