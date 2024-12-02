@@ -29,3 +29,9 @@ Get first and last day of current month
 frappe.datetime.month_start()
 frappe.datetime.month_end()
 ```
+
+Get today date and add or subtract from date
+```sh
+let today = frappe.datetime.nowdate()   // '2024-12-02' <'string'>
+let one_month_before_today = frappe.datetime.add_days(frappe.datetime.nowdate(), -30)  // '2024-12-02' <'string'>
+```
