@@ -8,7 +8,7 @@ https://github.com/D-codE-Hub/Guide-to-Install-Frappe-ERPNext-in-Ubuntu-22.04-LT
 **Root user : install python,mariadb**
 ```sh
 timedatectl list-timezones
-sudo timedatectl set-timezone Asia/Calcutta Asia/Bahrain
+sudo timedatectl set-timezone Asia/Calcutta Asia/Bahrain Asia/Riyadh
 timedatectl
 ```
 ```sh
