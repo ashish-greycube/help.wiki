@@ -3,6 +3,11 @@
 {{frappe.get_url()}}
 ```
 
+#### loop index
+```
+{{loop.index}}
+```
+
 #### for get length
 ```
 {{ products | length }} <br>
