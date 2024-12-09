@@ -8,6 +8,11 @@
 {{loop.index}}
 ```
 
+#### convert negative value to positive 
+```
+{{doc.total_advance|abs}}
+```
+
 #### for get length
 ```
 {{ products | length }} <br>
