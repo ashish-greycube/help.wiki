@@ -27,8 +27,10 @@ Add days, months, in date
 from frappe.utils import getdate, nowdate, add_to_date
 
 today_date = nowdate() # 2024-12-11 <class 'str'>
+
 next_month = add_to_date(nowdate(), months=1) # 2025-01-11 <class 'str'>
 previous_month = add_to_date(nowdate(), months=-1) # 2024-11-11 <class 'str'>
+
 next_day = add_to_date(nowdate(), days=1) # 2024-12-12 <class 'str'>
 previous_day = add_to_date(nowdate(), days=-1) # 2024-12-10 <class 'str'>
 ```
