@@ -80,7 +80,7 @@ bench new-app app_name
 bench add-frappe-ui
 ```
 
-<img src="https://github.com/user-attachments/assets/6f63db30-b64d-4042-b50c-60bee70fa23b" width=60% heigth=auto>
+<img src="https://github.com/user-attachments/assets/6f63db30-b64d-4042-b50c-60bee70fa23b" width=80% heigth=auto>
 
 #### 3. create desk page:
 
