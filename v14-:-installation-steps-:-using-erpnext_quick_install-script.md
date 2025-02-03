@@ -81,5 +81,10 @@ MAILTO="nafea3349891@gmail.com,comtecherp@gmail.com,admin@greycube.in"
 30 1 15-21 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
 ```
 
+**restore dump**
+```
+bench --site xtc.greycube.in  restore /home/frappe/20230414_172124-xtc_greycube_in-database.sql.gz --with-public-files /home/frappe/20230414_172124-xtc_greycube_in-files.tar --with-private-files /home/frappe/20230414_172124-xtc_greycube_in-private-files.tar
+```
+
 
 
