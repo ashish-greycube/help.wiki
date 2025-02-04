@@ -69,6 +69,39 @@ max_allowed_packet = 2G
 ```
 sudo service mysql restart
 ```
+**Get SSL certificate : frappe user**
+
+```
+$ bench config dns_multitenant on
+$ sudo service nginx stop
+
+(1)$ sudo certbot certonly --standalone
+It will ask questions..domain name.ex
+Please enter in your domain name(s) (comma and/or space separated)  (Enter 'c'
+to cancel): abc.xyz.com
+
+it would give output..like below..note the certificate path generated and ensure same is in site_config.json
+   /etc/letsencrypt/live/abc.xyz.com/fullchain.pem
+   Your key file has been saved at:
+   /etc/letsencrypt/live/abc.xyz.com/privkey.pem
+ensure same is in site_config.json
+(2)frappe@vmi494576:~/frappe-bench/sites/abc.xyz.com$ nano site_config.json
+
+"ssl_certificate":"/etc/letsencrypt/live/abc.xyz.com/fullchain.pem",
+"ssl_certificate_key":"/etc/letsencrypt/live/abc.xyz.com/privkey.pem"
+
+bench --site demo14.greycube.in set-config ssl_certificate `sslpath`
+bench --site demo14.greycube.in set-config ssl_certificate_key `keypath`
+
+(2.2) take backup of nginx
+/frappe-bench/config$ cp nginx.conf nginx.conf_mar_2
+
+
+(3)~/frappe-bench$ bench setup nginx
+(4)/frappe-bench$ sudo service nginx start
+(5)~/frappe-bench$ sudo service nginx reload  <-- **donot forget**
+```
+
 **renew ssl**
 switch to root user
 ```
