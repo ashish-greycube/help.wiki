@@ -107,8 +107,9 @@ group by
     print('data',data)
     return data    
 ```
+<hr>
 
-*Add Column as per Filter Dates Range*:
+**Add Column as per Filter Dates Range**:
 
 Ref: [https://github.com/ashish-greycube/farki/blob/main/farki/farki/report/petpooja_log_summary/petpooja_log_summary.py#L73](https://github.com/ashish-greycube/farki/blob/main/farki/farki/report/petpooja_log_summary/petpooja_log_summary.py#L73)
 
