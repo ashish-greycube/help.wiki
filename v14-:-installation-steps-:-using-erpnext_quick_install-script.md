@@ -48,6 +48,9 @@ cd erpnext_quick_install
 chmod +x erpnext_install.sh
 source erpnext_install.sh
 ```
+Q. Would you like to install SSL? **Ans: yes**<br>
+![image](https://github.com/user-attachments/assets/0486352b-f1a5-4302-b905-2f5fd6a8db65)
+
 
 **mariadb setup**
 ```
