@@ -107,3 +107,68 @@ group by
     print('data',data)
     return data    
 ```
+
+*Add Column as per Filter Dates Range*:
+
+Ref: [https://github.com/ashish-greycube/farki/blob/main/farki/farki/report/petpooja_log_summary/petpooja_log_summary.py#L73](https://github.com/ashish-greycube/farki/blob/main/farki/farki/report/petpooja_log_summary/petpooja_log_summary.py#L73)
+
+```
+def get_data(filters, columns):
+	data = []
+
+	conditions = get_conditions(filters)
+	data = frappe.db.sql(
+		"""SELECT
+		ppl.branch as branch, ppl.business_date as business_date, ppl.invoice_status as invoice_status, 1 as count_log
+		From `tabPet Pooja Log` as ppl
+		Where {0}""".format(conditions),filters,as_dict=1,debug=1)
+
+	result = make_report(data, filters, columns)
+	# print(result)
+
+	return result
+
+
+
+def make_report(data, filters, columns):
+        from itertools import groupby
+        from frappe.utils import flt, date_diff, getdate, cstr, cint
+        import datetime
+
+	result = []
+
+	from_date, to_date = filters.get("from_date"), filters.get("to_date")
+	numdays = date_diff(to_date, from_date)
+
+	dates = [
+		(getdate(to_date) - datetime.timedelta(days=x)).strftime("%Y-%m-%d")
+		for x in range(numdays)
+	]
+
+	dates.append(filters.get("from_date"))
+
+	for dt in dates:
+		columns.append(
+				{
+					"fieldname": dt,
+					"label": dt,
+					"fieldtype": "Data",
+					"width": 150,
+				}
+			)
+
+	grouping_key = lambda o: (o["branch"], o["invoice_status"])
+	for (branch, invoice_status), rows in groupby(
+		sorted(data, key=grouping_key), key=grouping_key
+	):
+		_rows = list(rows)
+
+		row = {
+			"branch": branch,
+			"invoice_status": invoice_status,
+		}
+
+		result.append(row)
+			
+	return result
+```
