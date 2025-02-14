@@ -64,7 +64,7 @@ collation-server = utf8mb4_unicode_ci
 innodb_log_file_size = 2G
 innodb_log_buffer_size = 512M
 innodb_strict_mode=0
-
+max_allowed_packet=1073741824
 [mysql]
 default-character-set = utf8mb4
 max_allowed_packet = 2G
