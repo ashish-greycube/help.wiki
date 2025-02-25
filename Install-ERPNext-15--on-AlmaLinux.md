@@ -82,6 +82,8 @@ Next, in your terminal, use the following command(Import MariaDB 10.6 Repository
 
     curl -LsS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash -s -- --mariadb-server-version=10.6
 
+    sudo dnf install mariadb-server mariadb
+
 Alternatively, you can install the following extras.
 
     sudo dnf install mariadb-backup MariaDB-devel -y
