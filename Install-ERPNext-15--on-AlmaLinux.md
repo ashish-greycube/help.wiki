@@ -55,8 +55,21 @@ Now, install pip3 and wheel dependencies with the newly installed Python3.12 ver
 
 	python3 -m pip install --upgrade pip setuptools wheel
 
+### Step 4: Install wkhtmltopdf 
+	
+Install the Required Dependencies for wkhtmltopdf
 
-### Step 4: Install the MariaDB database server
+	sudo yum install -y xorg-x11-fonts-75dpi xorg-x11-fonts-Type1 libpng libjpeg openssl icu libX11 libXext libXrender xorg-x11-fonts-Type1 xorg-x11-fonts-75dpi
+
+Download the rpm package from github
+
+	wget https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6.1-2/wkhtmltox-0.12.6.1-2.almalinux9.x86_64.rpm
+
+Install the package
+
+	sudo dnf install ./wkhtmltox-0.12.6.1-2.almalinux9.x86_64.rpm
+
+### Step 5: Install the MariaDB database server
 
 
 Installing the latest version of MariaDB 10.6 is straightforward using the official bash script, as any updates will be instant once deployed to the official repositories.
@@ -157,7 +170,7 @@ After adding these lines, restart the MariaDB service:
 	sudo systemctl restart mariadb
 
 
-### Step 5. Create Frappe User
+### Step 6: Create Frappe User
 
 First, create an Frappe user, add to the wheel group, and set a password.
 
@@ -179,7 +192,7 @@ Go into the /home directory of the erpnext user:
 	cd /home/frappe/
 
 
-### Step 6: Install NodeJS
+### Step 7: Install NodeJS
 ERPNext’s latest version, 15, requires a newer NodeJS version, such as NodeJS 18. To install nodejs execute the following command:
 
     yum module list nodejs 
@@ -288,7 +301,7 @@ Once the scheduler is enabled, we need to get the ERPNext app and install it wit
 
 	bench --site YourDomainName  install-app erpnext
 
-### Step 7: Setup Production Mode
+### Step 8: Setup Production Mode
 Now, we can install the bench in production mode with the following substeps:
 
 	pip3 install frappe-bench
