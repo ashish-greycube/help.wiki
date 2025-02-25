@@ -123,8 +123,8 @@ You should receive the following output:
 	Feb 10 03:59:50 host.test.vps systemd[1]: Starting MariaDB 10.3 database server...
 	Feb 10 03:59:50 host.test.vps mysql-prepare-db-dir[47223]: Initializing MariaDB database
 	Feb 10 03:59:54 host.test.vps mysqld[47326]: 2023-02-10  3:59:54 0 [Note] /usr/libexec/mysqld (mysqld 10.3.35-MariaDB) starting as 
- process 47326 ...
-	Feb 10 03:59:54 host.test.vps systemd[1]: Started MariaDB 10.3 database server.
+         process 47326 ...
+	 Feb 10 03:59:54 host.test.vps systemd[1]: Started MariaDB 10.3 database server.
 
 We must secure the database instance and set MySQL root password:
 
