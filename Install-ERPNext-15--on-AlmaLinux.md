@@ -14,8 +14,9 @@ After installation of the required dependencies, start and enable the Redis serv
 	sudo systemctl start redis && sudo systemctl enable redis
 
 Then install Supervisor
-       sudo yum -y install supervisor
-       pip install supervisor
+
+    sudo yum -y install supervisor
+    pip install supervisor
 
 
 
@@ -134,7 +135,7 @@ You should receive the following output:
 
 We must secure the database instance and set MySQL root password:
 
-	mysql_secure_installation
+	mysql_secure_installation  OR mariadb-secure-installation
 
 Follow the steps to secure the database:
 	Enter current password for root (enter for none): Hit Enter
@@ -191,11 +192,15 @@ First, create an Frappe user, add to the wheel group, and set a password.
 	Retype new password:
 	passwd: all authentication tokens updated successfully.
 
-Switch to the erpnext user.
+Then gives all the permission to the user
+       
+    chmod -R o+rx /home/frappe
+       
+Switch to the frappe user
 
 	su - frappe
 
-Go into the /home directory of the erpnext user:
+Go into the /home directory of the frappe user:
 
 	cd /home/frappe/
 
@@ -221,7 +226,7 @@ You should get the following output:
 
 After nodejs installation, we will install Yarn:
 
-	npm install -g yarn
+	sudo npm install -g yarn
 
 Check the installed Yarn version with the yarn -v command:
 
@@ -314,9 +319,9 @@ Now, we can install the bench in production mode with the following substeps:
 
 	pip3 install frappe-bench
 
-Next, we will install Nginx and Supervisor:
+Next, we will install Nginx:
 
-	sudo yum install nginx supervisor -y
+	sudo yum install nginx -y
 
 Save the file, close it, and start both services:
 
@@ -324,7 +329,7 @@ Save the file, close it, and start both services:
 
 	sudo systemctl start supervisord && sudo systemctl enable supervisord
 
-If Error Occur Like this: **Job for supervisord.service failed because the control process exited with error code** then run following Command, If not then continue to Create Symbolic Link.
+If Error Occur Like this: **Job for supervisord.service failed because the control process exited with error code** then run following Command on Root Directory, If not then continue to Create Symbolic Link.
 
     pip install supervisor
 
