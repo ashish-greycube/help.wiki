@@ -13,6 +13,12 @@ After installation of the required dependencies, start and enable the Redis serv
 
 	sudo systemctl start redis && sudo systemctl enable redis
 
+Then install Supervisor
+       sudo yum -y install supervisor
+       pip install supervisor
+
+
+
 ### Step 3. Install Python
 The latest version of ERPNext requires python version 3.12. To install the Python 3.12 version, execute the following commands:
 
