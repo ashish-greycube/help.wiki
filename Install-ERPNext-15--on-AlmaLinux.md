@@ -171,7 +171,6 @@ Next, we need to add the lines of code below in /etc/my.cnf file:
 	collation-server = utf8mb4_unicode_ci
 
 	[mysql]
-
 	default-character-set = utf8mb4
 
 After adding these lines, restart the MariaDB service:
@@ -208,11 +207,11 @@ Go into the /home directory of the frappe user:
 ### Step 7: Install NodeJS
 ERPNext’s latest version, 15, requires a newer NodeJS version, such as NodeJS 18. To install nodejs execute the following command:
 
-    yum module list nodejs 
+    sudo yum module list nodejs 
 
-    yum module enable nodejs:18
+    sudo yum module enable nodejs:18
 
-    yum install nodejs -y
+    sudo yum install nodejs -y
 
 After installation, check the Node and NPM versions with the following command:
 
