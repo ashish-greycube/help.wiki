@@ -320,7 +320,7 @@ Now, we can install the bench in production mode with the following substeps:
 
 Next, we will install Nginx:
 
-	sudo yum install nginx -y
+	sudo yum install nginx supervisor -y
 
 Save the file, close it, and start both services:
 
