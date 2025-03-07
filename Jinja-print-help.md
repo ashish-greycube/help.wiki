@@ -199,6 +199,31 @@ jinja = {
 <div class="page-break"></div>
 ```
 
+## List nested ordering
+.html
+```
+<ol style="counter-reset: item">
+  <li class="nested_list">Item</li>
+  <li class="nested_list">Thing</li>
+  <li class="nested_list">Other</li>
+  <li class="nested_list">Four
+    <ol>
+      <li class="nested_list">Foo</li>
+      <li class="nested_list">Bar</li>
+      <li class="nested_list">Of</li>
+      <li class="nested_list">Course</li>
+    </ol>
+  <li class="nested_list">Else</li>
+</ol>
+```
+.css
+```
+OL { counter-reset: item }
+.nested_list { display: block }
+.nested_list:before { content: counters(item, ".") " "; counter-increment: item }
+```
+![image](https://github.com/user-attachments/assets/bd449ac5-0af4-4310-b17e-747432e30ff1)
+
 
 ## In Email Template add border in table
 
