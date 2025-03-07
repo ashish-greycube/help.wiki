@@ -22,3 +22,39 @@ $('a[data-toggle="tab"]').on('shown.bs.tab', function (e) {
 ```
 
 Note: call this 'onload' or 'onload_post_render' event
+
+***
+### Importing Function From Another Js File / Include Js File
+
+1. Create **.bundle.js** file in public/js folder (e.g. _in_words.bundle.js_)
+
+2. In .bundle.js, to add function to frappe object
+
+```
+frappe.my_function = my_function
+
+```
+
+3.
+Include this JS File in Particular Js file,
+
+In js file,
+
+```
+{% include 'path of .bundle.js file'%}
+``` 
+
+**OR**
+
+Include this JS file in every js file of app,
+
+In hook.py:
+```
+app_include_js = "in_words.bundle.js"
+```
+**NOTE:**
+
+To Call .bundle.js function In another js file
+```
+let a = frappe.my_function()
+```
