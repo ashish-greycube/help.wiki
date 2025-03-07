@@ -267,3 +267,42 @@ bill_to_field={
                     }
                 }
 ```
+
+### Multi Select Dialog Box
+
+```
+new frappe.ui.form.MultiSelectDialog({
+                        doctype: "TAS Purchase Order",
+                        target: cur_frm,
+                        setters: {
+                            vendor: frm.doc.vendor || undefined,
+                        },
+                        add_filters_group: 1,
+                        // date_field: "transaction_date",
+                        allow_child_item_selection: 1,
+                        child_fieldname: "items",
+                        child_columns:  ["item_no", "qty", "color"],
+                        // get_query() {
+                        //     return {
+                        //         filters: { docstatus: ['!=', 2] }
+                        //     }
+                        // },
+                        onload: setTimeout(() => {
+                            cur_dialog.set_value('allow_child_item_selection', 1)
+                        }, 2000),
+                        action(selections, args) {
+                            if (args.filtered_children.length > 0 && selections.length > 0){
+                                frappe
+                                .call({
+                                    method: "make_quality_control_item_using_tas_po_items",
+                                    doc: frm.doc,
+                                    args: args.filtered_children,
+                                })
+                                .then(() => {
+                                    refresh_field("tas_po_name_1");
+                                });
+                            }
+                            cur_dialog.hide();
+                        }
+                    });
+```
