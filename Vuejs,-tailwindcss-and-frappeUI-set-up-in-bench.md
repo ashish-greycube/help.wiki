@@ -98,7 +98,7 @@ bench --site <site-name> add-desk-page --app <app-name>
 or 
 ```
 npm run dev
-num run build
+npm run build
 ```
 
 
