@@ -37,6 +37,8 @@ previous_day = add_to_date(nowdate(), days=-1) # 2024-12-10 <class 'str'>
 
 Get first and last day of any month
 ```sh
+from frappe.utils import get_first_day, get_last_day
+
 current_month_start_date = get_first_day(date)
 current_month_end_date = get_last_day(date)
 ```
