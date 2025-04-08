@@ -6,16 +6,29 @@ login
 
 go to terminal:
 
-usermod -aG sudo <user>
-sudo apt install git
-git clone https://github.com/flexcomng/erpnext_quick_install.git
-cd erpnext_quick_install
-chmod +x erpnext_install.sh
-source erpnext_install.sh
+usermod -aG sudo <user><br>
+sudo apt install git<br>
+git clone https://github.com/flexcomng/erpnext_quick_install.git<br>
+cd erpnext_quick_install<br>
+chmod +x erpnext_install.sh<br>
+source erpnext_install.sh<br>
 
 ===========   for v15-bench   ===========
 
 select option 3 (version-15)
+
+Bench Name is frappe-bench so if you want to change bench name, e.g- v15-bench, run below commands one by one and replace bench name.
+
+replace frappe-bench to v15-bench
+```
+sudo nano redis_queue.conf
+sudo nano redis_cache.conf
+```
+
+
+```
+bench setup requirments
+```
 
 ===========   for v12-bench   ===========
 
