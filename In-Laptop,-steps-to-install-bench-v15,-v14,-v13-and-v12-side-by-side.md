@@ -17,7 +17,8 @@ source erpnext_install.sh<br>
 
 select option 3 (version-15)
 
-In Production Setup Question, Select NO
+In Production Setup Question,<br>
+Would you like to continue with production install? (yes/no) --> no
 
 Bench Name is frappe-bench so if you want to change bench name, (e.g v15-bench), run below commands one by one and replace bench name.
 
