@@ -39,6 +39,7 @@ deactivate
 ===========   for v14-bench   ===========
 
 install python 3.10 and venv (use same command as for v12)
+node version: 14.19.0
 bench created successfully
 
 get-app erpnext
@@ -47,4 +48,4 @@ bench new-site demo14 --db-name demo14 --install-app erpnext
 
 ===========   for v13-bench   ===========
 
-create bench using python 3.8
+create bench using python 3.8 and node version: 14.19.0
