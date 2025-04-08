@@ -17,7 +17,7 @@ source erpnext_install.sh<br>
 
 select option 3 (version-15)
 
-Bench Name is frappe-bench so if you want to change bench name, e.g- v15-bench, run below commands one by one and replace bench name.
+Bench Name is frappe-bench so if you want to change bench name, (e.g v15-bench), run below commands one by one and replace bench name.
 
 replace frappe-bench to v15-bench
 ```
