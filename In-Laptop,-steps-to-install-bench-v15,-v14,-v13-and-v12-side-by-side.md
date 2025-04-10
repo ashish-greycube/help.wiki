@@ -35,30 +35,30 @@ bench setup requirments
 
 ===========   for v12-bench   ===========
 
-install python 3.8 and venv (refer wiki --> https://github.com/ashish-greycube/help/wiki/V12-bench-on-system-having-v14)
+install python 3.8 and venv (refer wiki --> https://github.com/ashish-greycube/help/wiki/V12-bench-on-system-having-v14)<br>
 install and use required node version (12.19.0)
 
 v12-bench created successfully
 
-while creation new site it throws mariadb error
-sol :
-change code in frappe/frappe/database/mariadb/setup_db.py (line 111 --> return True)
+while creation new site it throws mariadb error<br><br>
+sol :<br>
+change code in frappe/frappe/database/mariadb/setup_db.py (line 111 --> return True)<br>
 create new site
 
-get-app erpnext
-install app in site ---> if throws error of numpy:
-sol :
-source env/bin/activate
-pip install numpy==1.21.6
+get-app erpnext<br>
+install app in site ---> if throws error of numpy:<br><br>
+sol :<br>
+source env/bin/activate<br>
+pip install numpy==1.21.6<br>
 deactivate
 
 ===========   for v14-bench   ===========
 
-install python 3.10 and venv (use same command as for v12)
-node version: 14.19.0
-bench created successfully
+install python 3.10 and venv (use same command as for v12)<br>
+node version: 14.19.0<br>
+bench created successfully<br>
 
-get-app erpnext
+get-app erpnext<br>
 bench new-site demo14 --db-name demo14 --install-app erpnext
 
 
