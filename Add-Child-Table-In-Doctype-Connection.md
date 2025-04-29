@@ -33,3 +33,9 @@ def update_dashboard_link_for_core_doctype(doctype,link_doctype,link_fieldname, 
      except Exception:
          frappe.log_error(frappe.get_traceback())
 ```
+
+hook.py
+
+```
+after_migrate = "quality_inspection.migrate.after_migrate"
+```
