@@ -5,24 +5,22 @@ How to get node path ? Go to frappe folder and type
 which node
 ```
 ex
-
-`frappe@vmi1853423:~$ which node`
-
-`
+<pre>frappe@vmi1853423:~$ which node`
 /home/frappe/.nvm/versions/node/v18.16.0/bin/node
-`
+</pre>
 
 Then open supervisor.conf
 
-`
-frappe@vmi1853423:~/frappe-bench$ nano config/supervisor.conf`
+<pre>
+frappe@vmi1853423:~/frappe-bench$ nano config/supervisor.conf
+</pre>
 
 inside supervisor.conf
 
-```
+<pre>
 [program:frappe-bench-node-socketio]
 command=/usr/bin/node /home/frappe/frappe-bench/apps/frappe/socketio.js
-```
+</pre>
 
 change to
 
