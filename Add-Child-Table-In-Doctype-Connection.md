@@ -39,3 +39,6 @@ hook.py
 ```
 after_migrate = "quality_inspection.migrate.after_migrate"
 ```
+
+
+Ref : https://github.com/ashish-greycube/quality_inspection/blob/main/quality_inspection/migrate.py#L95
