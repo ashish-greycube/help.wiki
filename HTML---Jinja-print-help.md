@@ -193,6 +193,44 @@ jinja = {
 }
 ```
 
+## Repeat Table Header
+
+use **`<thead>`** to repeat header
+
+```
+<table class="table table-condensed table-hover table-bordered" style="border:1px solid black">
+     <thead>
+         <tr>
+            <th colspan=2><b>Repeat</b></th>
+            <th colspan=2><b>Header</b></th>
+         </tr>
+     </thead>
+     <tbody>
+         <tr>
+            <th>{{_("Item")}} </th>
+            <th>{{_("Qty")}}</th>
+            <th>{{_("Rate")}}</th>
+            <th>{{_("Amount")}} </th>
+         </tr>
+         
+         {% for item in doc.items %}
+         <tr>
+             <td>{{item.item_code}}</td>
+             <td>{{item.qty}}</td>
+             <td>{{item.rate}}</td>
+             <td>{{item.amount}}</td>
+         </tr>
+         {% endfor %}
+     </tbody>
+</table>
+``` 
+.css to avoid page break in row
+
+```
+thead { display: table-header-group } 
+tr { page-break-inside: avoid }
+```
+
 #### Page Break 
 
 ```
