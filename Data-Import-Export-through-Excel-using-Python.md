@@ -1,5 +1,6 @@
 #### Download Formatted Excel
 
+in .py
 ```
 from frappe.utils.xlsxutils import build_xlsx_response
 
@@ -35,6 +36,19 @@ def download_formatted_excel(name=None):
         ],
     ]
     return build_xlsx_response(data, "BOM_Uploader_MW.xlsx")
+```
+in .js
+```
+frappe.ui.form.on("BOM Uploader MW", {
+	download_formatted_excel(frm) {
+        open_url_post(
+					"/api/method/mech.mech.doctype.bom_uploader_mw.bom_uploader_mw.download_formatted_excel",
+					{
+                        name: frm.doc.name,
+					}
+				);
+	},
+});
 ```
 
 #### Read Excel
