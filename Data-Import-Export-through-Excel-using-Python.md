@@ -42,11 +42,11 @@ in .js
 frappe.ui.form.on("BOM Uploader MW", {
 	download_formatted_excel(frm) {
         open_url_post(
-					"/api/method/mech.mech.doctype.bom_uploader_mw.bom_uploader_mw.download_formatted_excel",
-					{
+		       "/api/method/mech.mech.doctype.bom_uploader_mw.bom_uploader_mw.download_formatted_excel",
+			{
                         name: frm.doc.name,
-					}
-				);
+			}
+		    );
 	},
 });
 ```
