@@ -358,3 +358,16 @@ After:
 
 ```
 
+## Set Writing Mode vertical using CSS
+
+#### Type - 1
+```
+<td style="writing-mode: vertical-lr;" rowspan="6">1 Employee Data</td>
+```
+![image](https://github.com/user-attachments/assets/20ee9031-87ce-44ab-8dd9-685e1c316b23)
+
+#### Type - 2
+```
+<td style="text-align: center; writing-mode: vertical-lr; text-orientation: upright;">NEFT/RTGS</td>
+```
+![image](https://github.com/user-attachments/assets/c909fd80-7601-4eb8-995f-5cffd88d63d3)
