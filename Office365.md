@@ -6,4 +6,6 @@
 ![image](https://github.com/user-attachments/assets/04446ee0-f479-41fc-9060-ac1dcce6fd2e)
 
 https://entra.microsoft.com/
+
+
 https://docs.frappe.io/framework/user/en/guides/deployment/how-to-enable-social-logins#office-365
