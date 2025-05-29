@@ -371,3 +371,37 @@ After:
 <td style="text-align: center; writing-mode: vertical-lr; text-orientation: upright;">NEFT/RTGS</td>
 ```
 ![image](https://github.com/user-attachments/assets/c909fd80-7601-4eb8-995f-5cffd88d63d3)
+
+## Set Watermark in Print Format
+#### HTML
+```
+<div class="watermark">
+   <img src="/files/vb_logo.png" />
+</div>
+
+```
+#### CSS
+```
+.watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    font-size: 100px;
+    color: rgba(0, 0, 0, 0.3); 
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none; 
+    opacity:0.2;
+  }
+
+  @media print {
+    .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+      opacity:0.2;
+    }
+  }
+```
