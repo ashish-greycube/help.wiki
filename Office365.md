@@ -5,6 +5,9 @@
 ![image](https://github.com/user-attachments/assets/539f37d4-817b-4842-a448-d67cd6b3067e)
 ![image](https://github.com/user-attachments/assets/04446ee0-f479-41fc-9060-ac1dcce6fd2e)
 
+
+
+
 https://entra.microsoft.com/
 
 
