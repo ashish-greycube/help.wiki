@@ -405,3 +405,15 @@ After:
     }
   }
 ```
+
+## Set Page Size in Print Format PDF
+#### HTML
+```
+<head>
+    <meta name="pdfkit-page-width" content="8.5in"/>
+    <meta name="pdfkit-page-height" content="14in"/>
+</head>	
+```
+Put this code inside your HTML Code and, Change above values(i.e content) according to required page size
+
+[Click Here for Different Page size Width and Height Values](https://www.adobe.com/uk/creativecloud/design/discover/a5-format.html) 
