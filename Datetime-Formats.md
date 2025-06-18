@@ -46,6 +46,16 @@ from frappe.utils import get_first_day, get_last_day
 current_month_start_date = get_first_day(date)
 current_month_end_date = get_last_day(date)
 ```
+
+Get difference between two dates
+```sh
+from frappe.utils import date_diff
+
+start_date = 2024-11-11
+end_date = 2024-11-16
+
+no_of_days = date_diff(end_date,start_date) # 5
+```
 ### Javascript
 
 Get first and last day of current month
