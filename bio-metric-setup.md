@@ -71,3 +71,28 @@ for hourly shift_type.process_auto_attendance_for_all_shifts to run and mark att
 `python3.exe -c "from erpnext_sync import main; main()"`
 
 ***
+* local_config.py
+```
+# ERPNext related configs
+ERPNEXT_API_KEY = '6ada8c9e98c6aa6'
+ERPNEXT_API_SECRET = '6af54468481b826'
+ERPNEXT_URL = 'https://erp.doitc.com.sa/'
+
+ERPNEXT_VERSION = 14
+
+# operational configs
+PULL_FREQUENCY = 1 or 60 # in minutes
+LOGS_DIRECTORY = 'logs' # logs of this script is stored in this directory
+IMPORT_START_DATE = '20250702' or None # format: '20190501'
+
+# Biometric device configs (all keys mandatory)
+    #- device_id - must be unique, strictly alphanumerical chars only. no space allowed.
+    #- ip - device IP Address
+    #- punch_direction - 'IN'/'OUT'/'AUTO'/None
+    #- clear_from_device_on_fetch: if set to true then attendance is deleted after fetch is successful.
+    #(Caution: this feature can lead to data loss if used carelessly.)
+devices = [{"device_id": 'main', "ip": "192.168.2.200", "punch_direction": None, "clear_from_device_on_fetch": False,'latitude':0.0000,'longitude':0.0000}]
+
+# Configs updating sync timestamp in the Shift Type DocType
+shift_type_device_mapping = [{"shift_type_name": "الوردية الرسمية", "related_device_id": [""]}]
+```
