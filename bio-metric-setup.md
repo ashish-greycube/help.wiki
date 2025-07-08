@@ -74,9 +74,9 @@ for hourly shift_type.process_auto_attendance_for_all_shifts to run and mark att
 * local_config.py
 ```
 # ERPNext related configs
-ERPNEXT_API_KEY = '6ada8c9e98c6aa6'
-ERPNEXT_API_SECRET = '6af54468481b826'
-ERPNEXT_URL = 'https://erp.doitc.com.sa/'
+ERPNEXT_API_KEY = 'XX'
+ERPNEXT_API_SECRET = 'YY'
+ERPNEXT_URL = 'https://erp.xx.com/'
 
 ERPNEXT_VERSION = 14
 
