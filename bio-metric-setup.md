@@ -47,24 +47,27 @@ for hourly shift_type.process_auto_attendance_for_all_shifts to run and mark att
 ***
 ### Steps for windows server 2006
 * download python 3.6+
-```https://www.python.org/ftp/python/3.13.5/python-3.13.5-amd64.exe```
+`https://www.python.org/ftp/python/3.13.5/python-3.13.5-amd64.exe`
+
 
 * install python
-```https://utho.com/docs/windows/how-to-install-python-3-7-on-windows-server-2012-r2-2016-2019-2022-via-powershell/
-C:\Users\Administrator\Downloads\python-3.13.5-amd64.exe /quiet InstallAllUsers=1 PrependPath=1 Include_test=0```
+`https://utho.com/docs/windows/how-to-install-python-3-7-on-windows-server-2012-r2-2016-2019-2022-via-powershell`
+`C:\Users\Administrator\Downloads\python-3.13.5-amd64.exe /quiet InstallAllUsers=1 PrependPath=1 Include_test=0`
 
 * get repo
-```Download zip on desktop from  https://github.com/frappe/biometric-attendance-sync-tool```
+`Download zip on desktop from  https://github.com/frappe/biometric-attendance-sync-tool`
 
 * local path
-```C:\Users\Administrator\Desktop\Attendance_GC\biometric-attendance-sync-tool-master```
+`C:\Users\Administrator\Desktop\Attendance_GC\biometric-attendance-sync-tool-master`
 
 * setup requirements
-```cd biometric-attendance-sync-tool 
-pip3 install -r requirements.txt```
+`cd biometric-attendance-sync-tool `
+`pip3 install -r requirements.txt`
 
 * copy  local_config.py
 
 * scheduler tool
-```https://www.splinterware.com/download/ssfree.exe
-python3.exe -c "from erpnext_sync import main; main()"```
+`https://www.splinterware.com/download/ssfree.exe`
+`python3.exe -c "from erpnext_sync import main; main()"`
+
+***
