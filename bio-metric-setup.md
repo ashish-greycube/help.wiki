@@ -43,3 +43,28 @@ shift_type_device_mapping = [
 for hourly shift_type.process_auto_attendance_for_all_shifts to run and mark attendance, following fields should have value
 
 ![image](https://github.com/ashish-greycube/help/assets/29812965/e8643e5c-c09e-44f8-aabf-89f3f1e09460)
+
+***
+### Steps for windows server 2006
+* download python 3.6+
+```https://www.python.org/ftp/python/3.13.5/python-3.13.5-amd64.exe```
+
+* install python
+```https://utho.com/docs/windows/how-to-install-python-3-7-on-windows-server-2012-r2-2016-2019-2022-via-powershell/
+C:\Users\Administrator\Downloads\python-3.13.5-amd64.exe /quiet InstallAllUsers=1 PrependPath=1 Include_test=0```
+
+* get repo
+```Download zip on desktop from  https://github.com/frappe/biometric-attendance-sync-tool```
+
+* local path
+```C:\Users\Administrator\Desktop\Attendance_GC\biometric-attendance-sync-tool-master```
+
+* setup requirements
+```cd biometric-attendance-sync-tool 
+pip3 install -r requirements.txt```
+
+* copy  local_config.py
+
+* scheduler tool
+```https://www.splinterware.com/download/ssfree.exe
+python3.exe -c "from erpnext_sync import main; main()"```
