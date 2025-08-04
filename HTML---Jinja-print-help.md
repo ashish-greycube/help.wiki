@@ -152,6 +152,15 @@ jinja = {
 
 ## HTML for Print Format
 
+#### Override Print Format Margin (or Any Style)
+
+```
+.print-format {
+    margin-bottom: -4px !important;
+    margin-top: 100px !important;
+}
+```
+
 #### set width of column 
 
 ```
