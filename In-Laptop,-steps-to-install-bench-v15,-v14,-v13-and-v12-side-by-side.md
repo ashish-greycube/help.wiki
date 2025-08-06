@@ -70,16 +70,16 @@ create bench using python 3.8 and node version: 14.19.0
 
 App list :
 
-Zoho 
-Slack
-dbeaver
-Visual Studio Code
-Google chrome
-Sublime text
-Postman (fro app store snap)
-Kazam
-VLC (from app store snap)
-Flameshot (from app store debian)
+Zoho <br>
+Slack <br>
+dbeaver <br>
+Visual Studio Code <br>
+Google chrome <br>
+Sublime text <br>
+Postman (fro app store snap) <br>
+Kazam <br>
+VLC (from app store snap) <br>
+Flameshot (from app store debian) <br>
 Asbru
 
 
