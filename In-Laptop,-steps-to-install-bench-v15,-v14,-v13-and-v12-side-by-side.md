@@ -65,3 +65,26 @@ bench new-site demo14 --db-name demo14 --install-app erpnext
 ===========   for v13-bench   ===========
 
 create bench using python 3.8 and node version: 14.19.0
+
+
+
+App list :
+
+Zoho 
+Slack
+dbeaver
+Visual Studio Code
+Google chrome
+Sublime text
+Postman (fro app store snap)
+Kazam
+VLC (from app store snap)
+Flameshot (from app store debian)
+Asbru
+
+
+to fix Flameshot issue : 
+```
+Now, navigate to /etc/gdm3/custom.conf
+Remove the comment on #WaylandEnable=false
+```
