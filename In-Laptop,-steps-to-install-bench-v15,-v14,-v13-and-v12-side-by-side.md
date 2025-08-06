@@ -67,6 +67,7 @@ bench new-site demo14 --db-name demo14 --install-app erpnext
 create bench using python 3.8 and node version: 14.19.0
 
 
+==================================
 
 App list :
 
@@ -76,11 +77,12 @@ dbeaver <br>
 Visual Studio Code <br>
 Google chrome <br>
 Sublime text <br>
-Postman (fro app store snap) <br>
+Postman (from app store snap) <br>
 Kazam <br>
 VLC (from app store snap) <br>
 Flameshot (from app store debian) <br>
 Asbru
+
 
 
 to fix Flameshot issue : 
