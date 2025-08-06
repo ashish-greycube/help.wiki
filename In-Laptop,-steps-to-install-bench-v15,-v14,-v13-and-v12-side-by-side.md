@@ -33,6 +33,19 @@ sudo nano redis_cache.conf
 bench setup requirments
 ```
 
+Now run,
+```
+bench start
+```
+
+if throws error : No such file or directory: 'yarn'
+
+then run below command : 
+```
+sudo apt-get update \
+  && sudo apt-get install npm \
+  && sudo npm install -g yarn
+```
 ===========   for v12-bench   ===========
 
 install python 3.8 and venv (refer wiki --> https://github.com/ashish-greycube/help/wiki/V12-bench-on-system-having-v14)<br>
