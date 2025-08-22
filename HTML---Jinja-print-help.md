@@ -426,3 +426,45 @@ After:
 Put this code inside your HTML Code and, Change above values(i.e content) according to required page size
 
 [Click Here for Different Page size Width and Height Values](https://www.adobe.com/uk/creativecloud/design/discover/a5-format.html) 
+
+
+## Print Format Hacks to use Python Funtions
+
+```
+{# Print format - get data not in doc #}
+
+{# can use frappe usual api - get_doc, get_list etc. #}
+{% set user_json = frappe.get_doc("User", "Administrator") %}
+
+
+{# get data from whitelisted method in a controller #}
+{% set so_custom_api_data = frappe.call("amazon_sp_erpnext.amazon_sp_erpnext.report.html_sample.html_sample.get_data")%}
+
+{# get data from existing reports. Note: report_result has columns, result etc #}
+{% set report_result = frappe.call('frappe.desk.query_report.run', report_name="item_test") %}
+
+{# get data from query. Works but Not recommended! instead create a py method in controller and call the method here #}
+{% set so_data = frappe.db.sql("select name, customer from `tabSales Order` tso limit 3 ", as_dict=True) %}
+
+
+
+<h2>{{user_json.username}}</h2>
+
+<hr>
+
+{{
+    so_custom_api_data | json
+}}
+
+
+<hr>
+
+
+<ul>
+{% for d in so_data %}
+    <li>
+        {{d | json}}
+    </li>
+{% endfor %}
+</ul>
+```
