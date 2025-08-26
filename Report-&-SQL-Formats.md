@@ -178,8 +178,6 @@ def make_report(data, filters, columns):
 
 **after_datatable_render**: triggers after the report data is loaded
 
-e.g
-
 ```
 frappe.query_reports["Your Report"] = {
 	"filters": [],
