@@ -173,3 +173,18 @@ def make_report(data, filters, columns):
 			
 	return result
 ```
+
+## JS Report Event:
+
+**after_datatable_render**: triggers after the report data is loaded
+
+e.g
+
+```
+frappe.query_reports["Your Report"] = {
+	"filters": [],
+	after_datatable_render: function (report) {
+		console.log("after_datatable_render-----------", report)
+	}
+};
+```
