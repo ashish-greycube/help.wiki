@@ -96,3 +96,10 @@ devices = [{"device_id": 'main', "ip": "192.168.2.200", "punch_direction": None,
 # Configs updating sync timestamp in the Shift Type DocType
 shift_type_device_mapping = [{"shift_type_name": "الوردية الرسمية", "related_device_id": [""]}]
 ```
+
+# Issue : checkin time from attendance device is overwritten to current time
+
+Solution : 
+use the API credentials of a user who has the HR User or HR Manager Role
+the employee should have read/write permission for employee checkin
+Ideally, create a user api_attendance with HR Manager Role and use its api/secret from device
