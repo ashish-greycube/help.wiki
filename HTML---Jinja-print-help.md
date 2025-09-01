@@ -496,9 +496,9 @@ Put this code inside your HTML Code and, Change above values(i.e content) accord
 
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/6fdaf3da-3419-4693-a7d7-dcdb59819a66" />
 
-```
-Solution: Separate Each Custom Block With Separate Sections As Shown Below.
-```
+
+### Solution: Separate Each Custom Block With Separate Sections As Shown Below.
+
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/ba1df444-56d1-49ba-bf15-30c9449283b9" />
 
 
