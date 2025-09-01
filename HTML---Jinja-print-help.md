@@ -494,4 +494,6 @@ Put this code inside your HTML Code and, Change above values(i.e content) accord
 
 ## For avoiding over-ride of custom blocks in Print Format
 
-![alt](https://files.slack.com/files-pri/TNNHD5PE2-F09CVU7B545/image.png)
+<img width="1607" height="1062" alt="image" src="https://github.com/user-attachments/assets/6fdaf3da-3419-4693-a7d7-dcdb59819a66" />
+
+
