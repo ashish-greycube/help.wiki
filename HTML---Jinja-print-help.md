@@ -470,7 +470,7 @@ Put this code inside your HTML Code and, Change above values(i.e content) accord
 ```
 
 
-## Set Footer At Bottom
+### Set Footer At Bottom
 ```
 .footer-wrapper {
     position: fixed;
@@ -490,6 +490,16 @@ Put this code inside your HTML Code and, Change above values(i.e content) accord
     }
 }
 ```
+
+### if border-radius not working directly
+
+```
+table{ border-collapse: separate; }
+
+th { border-radius: 0px 10px 0px 0px; }  //(right side) 
+
+th { border-radius: 10px 0px 0px 0px; } //(left side)
+``` 
 
 
 ## For avoiding over-ride of custom blocks in Print Format
