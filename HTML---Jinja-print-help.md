@@ -511,4 +511,11 @@ th { border-radius: 10px 0px 0px 0px; } //(left side)
 
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/ba1df444-56d1-49ba-bf15-30c9449283b9" />
 
+## Hindi Font For Print Format
+
+[Hindi Font: Palanquin](https://fonts.google.com/specimen/Palanquin?preview.layout=grid&lang=hi_Deva)
+
+<img width="889" height="252" alt="image" src="https://github.com/user-attachments/assets/1b379d00-69b8-4bc3-a630-801bb29e181a" />
+
+<img width="361" height="111" alt="image" src="https://github.com/user-attachments/assets/4b915f76-4c75-4094-8b3d-cd9b703d9246" />
 
