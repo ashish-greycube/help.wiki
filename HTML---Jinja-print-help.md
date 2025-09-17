@@ -472,19 +472,11 @@ Put this code inside your HTML Code and, Change above values(i.e content) accord
 
 ### Set Footer At Bottom
 ```
-.footer-wrapper {
-    position: fixed;
-    bottom: 0%;
-    left:0%;
-    right:0%;
-    z-index:-1;
-}
-
 @media print {
-    .footer-wrapper {
-      position: fixed;
+    .letter-head-footer {
+      position: fixed ;
       bottom: 0%;
-      left:0%;
+      left:0% ;
       right:0%;
       z-index:-1;
     }
