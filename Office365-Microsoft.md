@@ -12,3 +12,5 @@ https://entra.microsoft.com/
 
 
 https://docs.frappe.io/framework/user/en/guides/deployment/how-to-enable-social-logins#office-365
+
+https://docs.frappe.io/framework/user/en/microsoft-email-oauth
