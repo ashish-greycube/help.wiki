@@ -1,3 +1,6 @@
+Note : there is no version 15 at present, so in version you have to keep 14
+
+
 Device: eTime Track Lite
 OS : windows 10
 
