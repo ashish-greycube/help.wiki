@@ -123,5 +123,19 @@ MAILTO="nafea3349891@gmail.com,comtecherp@gmail.com,admin@greycube.in"
 bench --site xtc.greycube.in  restore /home/frappe/20230414_172124-xtc_greycube_in-database.sql.gz --with-public-files /home/frappe/20230414_172124-xtc_greycube_in-files.tar --with-private-files /home/frappe/20230414_172124-xtc_greycube_in-private-files.tar
 ```
 
+**error**
+```
+nginx error
+sudo nano /etc/nginx/nginx.conf
 
+after default_type application/octet-stream;
+
+log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+                  '$status $body_bytes_sent "$http_referer" '
+                  '"$http_user_agent" "$http_x_forwarded_for"';
+```
+[link](https://codewithkarani.com/2022/08/03/unknown-log-format-main-nginx/)
+
+
+***
 
