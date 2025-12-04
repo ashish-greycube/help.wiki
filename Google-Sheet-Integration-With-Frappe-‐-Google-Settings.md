@@ -28,3 +28,6 @@
 * Create Js and Py files in your custom app and put code as shown in below link : 
 
 https://datafeatures.medium.com/google-sheets-integration-with-frappe-ce552788d8d8
+
+#### Google Service Setup For Formation Gspread Library
+[Link](https://github.com/ashish-greycube/help/wiki/Reftek-Sheet-Integration-Setup-Steps)
