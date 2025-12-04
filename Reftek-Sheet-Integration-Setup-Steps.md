@@ -10,7 +10,7 @@
 * Go to Client as shown in image and click on create client
 <img width="1914" height="967" alt="image" src="https://github.com/user-attachments/assets/0442e7f7-7093-4d06-99b2-e50c8e0f16ab" />
 
-After save copy client id and secret.
+After save copy client id and secret as this is required in further steps.
 
 4. Give Access Of App to any user (email id )
 <img width="1910" height="926" alt="image" src="https://github.com/user-attachments/assets/bbc2d5d6-56bc-42c7-8bdf-ca425fe0cbc3" />
