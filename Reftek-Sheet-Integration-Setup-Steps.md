@@ -1,25 +1,25 @@
 ## Google Console Steps For Authorization
 1. Go to this site and create Project
 <img width="1740" height="586" alt="image" src="https://github.com/user-attachments/assets/8176f805-72a2-4472-a2cc-b12cdbb37fce" />
-<img width="1919" height="964" alt="image" src="https://github.com/user-attachments/assets/95cbb2da-d8bc-4d4f-b858-f452ae6e1232" />
+<img width="1919" height="672" alt="image" src="https://github.com/user-attachments/assets/95cbb2da-d8bc-4d4f-b858-f452ae6e1232" />
 
 2. Now go to Google Auth Platform and create Project.
-<img width="1270" height="902" alt="image" src="https://github.com/user-attachments/assets/3913817b-8df6-4120-a660-24df94dedd29" />
+<img width="1270" height="672" alt="image" src="https://github.com/user-attachments/assets/3913817b-8df6-4120-a660-24df94dedd29" />
 
 3. Create Credentials Using OAuth Client IDs:
 * Go to Client as shown in image and click on create client
-<img width="1914" height="967" alt="image" src="https://github.com/user-attachments/assets/0442e7f7-7093-4d06-99b2-e50c8e0f16ab" />
+<img width="1914" height="672" alt="image" src="https://github.com/user-attachments/assets/0442e7f7-7093-4d06-99b2-e50c8e0f16ab" />
 
 After save copy client id and secret as this is required in further steps.
 
 4. Give Access Of App to any user (email id )
-<img width="1910" height="926" alt="image" src="https://github.com/user-attachments/assets/bbc2d5d6-56bc-42c7-8bdf-ca425fe0cbc3" />
+<img width="1910" height="672" alt="image" src="https://github.com/user-attachments/assets/bbc2d5d6-56bc-42c7-8bdf-ca425fe0cbc3" />
 
 5. Enable Google APIs
 * Search for API & Services.
 * Go to Enabled API & services.
 * Click on Enable and Enable Below 2 API
-<img width="1918" height="964" alt="image" src="https://github.com/user-attachments/assets/516a77c1-0861-40f1-8da0-16e9f25569e0" />
+<img width="1918" height="672" alt="image" src="https://github.com/user-attachments/assets/516a77c1-0861-40f1-8da0-16e9f25569e0" />
 
 6. Go to ERPNext and complete **Google Settings**
 <img width="1252" height="786" alt="image" src="https://github.com/user-attachments/assets/c23ff4a4-9bf0-40d1-b950-af34aa3f27c0" />
@@ -37,7 +37,7 @@ After save copy client id and secret as this is required in further steps.
 Skip Optional Details and Hit Save
 
 2. Click Manage Service Accounts.
-<img width="1910" height="927" alt="image" src="https://github.com/user-attachments/assets/89e68b82-c6f5-4501-93e5-ab426a4893ca" />
+<img width="1910" height="627" alt="image" src="https://github.com/user-attachments/assets/89e68b82-c6f5-4501-93e5-ab426a4893ca" />
 
 3. Click On Manage Keys
 <img width="1670" height="672" alt="image" src="https://github.com/user-attachments/assets/da6b8838-ec92-4ffe-b656-a114f75c2c9c" />
