@@ -178,7 +178,7 @@ def make_report(data, filters, columns):
 
 **after_datatable_render**: triggers after the report data is loaded
 
-```
+```js
 frappe.query_reports["Your Report"] = {
 	"filters": [],
 	after_datatable_render: function (report) {
@@ -186,3 +186,39 @@ frappe.query_reports["Your Report"] = {
 	}
 };
 ```
+
+### Add Custom HTML Element In Report Using JQuery:
+```py
+onload: function (datatable) {
+	if ($("div[id='switch-buttons']").length == 0) {
+		$('.layout-main-section').find(".page-form").after(
+			`
+			<div class="btn-group my-3" role="group" aria-label="Basic example" style="margin-left:68rem;" id="switch-buttons">
+				<button type="button" class="btn btn-primary" id="detailed-btn">Detailed</button>
+				<button type="button" class="btn btn-secondary" id="summary-btn">Summary</button>
+			</div>
+		    `
+		);
+	}
+
+	$('button[id="detailed-btn"]').on("click", function () {
+		frappe.query_report.set_filter_value("view_type", "Detailed")
+		$('button[id="detailed-btn"]').addClass("btn-primary").removeClass("btn-secondary");
+		$('button[id="summary-btn"]').addClass("btn-secondary").removeClass("btn-primary");
+	});
+
+	$('button[id="summary-btn"]').on("click", function () {
+		frappe.query_report.set_filter_value("view_type", "Summary");
+		$('button[id="detailed-btn"]').addClass("btn-secondary").removeClass("btn-primary");
+		$('button[id="summary-btn"]').addClass("btn-primary").removeClass("btn-secondary");
+	});
+}
+```
+
+### To Add Indent In Report Rows:
+
+Refere Line No 109 In 
+[Code](https://github.com/ashish-greycube/stats/blob/f59eb7af5e265e9a45c3f1dda9ef150719ef3885/stats/stats/report/internal_salary_report/internal_salary_report.py#L109)
+
+<img width="1250" height="170" alt="image" src="https://github.com/user-attachments/assets/eba92b72-0d06-46d3-8f3c-f1330d4f9e2d" />
+
