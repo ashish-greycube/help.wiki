@@ -58,3 +58,15 @@ To Call .bundle.js function In another js file
 ```
 let a = frappe.my_function()
 ```
+
+### Set Filter In Table Multi Select Field
+
+```
+cur_frm.fields_dict.custom_default_budget_group_ledger_for_investment.get_query = function (doc) {
+            return {
+                filters: {
+                    "company": doc.name
+                },
+            }
+        }
+```
