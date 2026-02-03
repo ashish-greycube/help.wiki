@@ -1,4 +1,4 @@
-
+Cost:
 [ChatGPT Pricing](https://chatgpt.com/pricing/)
 
 Purchase **Plus** Plan
