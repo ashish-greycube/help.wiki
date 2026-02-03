@@ -35,3 +35,11 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e954dbf7-8b84-4f81-b20b-e868fff67ffc" />
 
+
+### Usage Steps
+* Start a New Chat : Click on the “+” icon
+
+* Select Your App
+
+<img width="60%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2335cf77-7764-47e8-bd00-70c5abb9a882" />
+
