@@ -43,3 +43,5 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="60%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2335cf77-7764-47e8-bd00-70c5abb9a882" />
 
+
+Prompt List: https://docs.google.com/spreadsheets/d/1dXNZRsUzD0lW4nzjC-dTYv0Hf7C04rLSfY3-WyGSrHs/edit?gid=0#gid=0
