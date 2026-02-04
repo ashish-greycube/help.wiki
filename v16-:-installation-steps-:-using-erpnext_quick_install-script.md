@@ -83,3 +83,30 @@ chmod +x erpnext_install.sh
 source erpnext_install.sh
 ```
 
+
+***
+
+## Drop Site Steps
+
+1. Go To Bench
+```
+cd frappe-bench/
+```
+
+2. Drop Site
+```
+bench drop-site site-name
+```
+
+3. Delete SSL CERTIFICATE
+```
+sudo certbot delete --cert-name site-name
+```
+
+4. once deleted need to run bench setup nginx
+```
+sudo service nginx stop
+bench setup nginx
+sudo service nginx start
+sudo service nginx reload  <-- **donot forget**
+```
