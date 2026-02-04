@@ -23,37 +23,40 @@ Other []:
 Is the information correct? [Y]
 ```
 
+
 2. Add the user to sudoers:
 
-```
-usermod -aG sudo frappe
-```
+> ```
+> usermod -aG sudo frappe
+> ```
+**OR**
 
-To manually add a user to the sudoers file, follow these steps:
+2. To manually add a user to the sudoers file, follow these steps:
 
-1. Switch to Root User:
-```
-su root
-```
+> 1. Switch to Root User:
+> ```
+> su root
+> ```
 
-2. Edit Sudoers File:
-```
-visudo
-```
+> 2. Edit Sudoers File:
+> ```
+> visudo
+> ```
 
-3. Add User Entry: Add the following line under the user privilege specification:
-```
-frappe ALL=(ALL:ALL) ALL
-```
+> 3. Add User Entry: Add the following line under the user privilege specification:
+> ```
+> frappe ALL=(ALL:ALL) ALL
+> ```
 
-4.Save and Exit: Press CTRL+X, then Y, and Enter to save and exit.
+> 4.Save and Exit: Press CTRL+X, then Y, and Enter to save and exit.
 
-5. Switch to frappe user:
+
+3. Switch to frappe user:
 ```
 su frappe
 ```
 
-6. Ensure you're on created user's home directory:
+4. Ensure you're on created user's home directory:
 ```
 cd /home/frappe
 ```
