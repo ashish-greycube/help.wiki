@@ -83,6 +83,59 @@ chmod +x erpnext_install.sh
 source erpnext_install.sh
 ```
 
+### set timezone
+
+```
+timedatectl list-timezones
+sudo timedatectl set-timezone Asia/Riyadh
+timedatectl
+```
+
+### create swap space
+
+```
+free -h
+sudo fallocate -l 6G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+free -h
+sudo cp /etc/fstab /etc/fstab.bak
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+sudo nano /etc/sysctl.conf
+vm.swappiness=10
+vm.vfs_cache_pressure=50
+```
+
+### allow port
+```
+sudo ufw allow 22,25,143,80,443,3306,3022,8000/tcp
+sudo ufw enable
+```
+
+### renew ssl
+
+1. switch to root user
+```
+su root
+```
+
+2. edit cron file
+```
+crontab -e
+```
+
+3. add below commands
+```
+MAILTO="nafea3349891@gmail.com,comtecherp@gmail.com,admin@greycube.in"
+# run at 1:30 early morning saudi arabia time(CEST) on 1st and 3rd friday of every month
+30 1 1-7 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+30 1 15-21 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+```
+
+
+
+
 
 ***
 
