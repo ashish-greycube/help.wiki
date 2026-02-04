@@ -5,7 +5,8 @@ Make sure you install the latest package versions by updating system packages if
 ```
 sudo apt update && sudo apt -y upgrade
 ```
-
+### ⚠️ Important!
+Do not run this script as root as it will fail when setting up the site. If your VPS default user is root, create a non-root user by following these steps:
 create a non-root user by following these steps:
 
 1. Create a new user (frappe)
