@@ -212,3 +212,27 @@ def customer_query(doctype, txt, searchfield, start, page_len, filters, as_dict=
 	)
 
 ```
+
+**If you want to override ERP's set_query for any core doctype child table:**
+
+```
+onload_post_render(frm){
+        frm.set_query("item_code", "items", function (doc, cdt, cdn) {
+            let row = locals[cdt][cdn]
+            if (row.custom_item_group_new) {
+                return {
+                    filters: {
+                        is_purchase_item: 1,
+                        item_group: row.custom_item_group_new || "",
+                    },
+                };
+            } else {
+                return {
+                    filters: {
+                        is_purchase_item: 1,
+                    },
+                };
+            }
+		});
+    }
+```
