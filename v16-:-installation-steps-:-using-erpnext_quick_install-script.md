@@ -87,13 +87,33 @@ chmod +x erpnext_install.sh
 source erpnext_install.sh
 ```
 
+### Add ssl certificate path in site_config.json file
+
+1. Open config file:
+```
+nano sites/[your site name]/site_config.json
+```
+
+2. Add below lines :
+```
+ "ssl_certificate": "/etc/letsencrypt/live/[your site name]/fullchain.pem",
+ "ssl_certificate_key": "/etc/letsencrypt/live/[your site name]/privkey.pem",
+```
+
+3. Run below commands one by one:
+```
+bench setup nginx
+sudo service nginx start
+sudo service nginx reload
+```
+
 ### set timezone
 
 ```
 timedatectl list-timezones
 sudo timedatectl set-timezone Asia/Riyadh
 timedatectl
-```
+``` 
 
 ### create swap space
 
