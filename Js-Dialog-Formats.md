@@ -306,3 +306,38 @@ new frappe.ui.form.MultiSelectDialog({
                         }
                     });
 ```
+
+
+### Add Link Field Filters In Standard Dialog Box
+```
+assigned_to_filter_for_new_task: function (frm) {
+    if (frm.doc.custom_campus) {
+        $(".new-task-btn").on("click", function () {
+            setTimeout(() => {
+                let dialog = frappe.ui.open_dialogs[0];
+                if (dialog && dialog.fields_dict) {
+                    let assigned_to_field = dialog.fields_dict.assigned_to;
+                    if (assigned_to_field) {
+                        assigned_to_field.get_query = function () {
+                            console.log("Inside Query")
+                            return {
+                                query: "fh_admission.api.filter_lead_owner_based_on_campus_for_campus_admin_role",
+                                filters: {
+                                    "campus": cur_frm.doc.custom_campus
+                                }
+                            };
+                        };            
+                        assigned_to_field.refresh();
+                    }
+                }
+            }, 500);
+        })
+    }
+},
+
+
+//Trigger the above event 
+onload_post_render: function (frm) {
+    frm.trigger("assigned_to_filter_for_new_task");
+},
+```
