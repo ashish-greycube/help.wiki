@@ -82,6 +82,19 @@ bench add-frappe-ui
 
 <img src="https://github.com/user-attachments/assets/6f63db30-b64d-4042-b50c-60bee70fa23b" width=90% heigth=auto>
 
+
+#### Update Vue to the latest
+
+go to - cd apps/[your_app_name]/[vue-app]
+```
+yarn add vue@latest 
+```
+
+#### Update Tailwind and its peers
+```
+yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
+```
+
 #### 3. create desk page:
 
 ```
