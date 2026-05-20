@@ -95,6 +95,22 @@ yarn add vue@latest
 yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
 ```
 
+#### Add Require Dependencies
+
+https://www.npmjs.com/package/vuedraggable <--  allowing drag-and-drop and synchronization with view model array (npm i vuedraggable)
+
+https://pinia.vuejs.org/getting-started.html <-- Pinia is a store library for Vue, it allows you to share a state across components/pages (npm install pinia)
+
+https://www.npmjs.com/package/dayjs?activeTab=readme <--- displays dates and times for modern browsers  (npm i dayjs)
+
+https://lucide.dev/guide/vue/ <--- vue icon components (npm install lucide-vue-next)
+
+https://www.npmjs.com/package/plyr <--- media player that supports modern browsers (npm i plyr)
+
+https://www.npmjs.com/package/vue-chartjs <-- easily create reuseable chart components (npm i vue-chartjs)
+
+https://www.npmjs.com/package/vue3-apexcharts <--  build interactive visualizations in vue (npm i vue3-apexcharts)
+
 #### 3. create desk page:
 
 ```
