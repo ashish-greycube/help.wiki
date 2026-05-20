@@ -83,6 +83,14 @@ bench add-frappe-ui
 <img src="https://github.com/user-attachments/assets/6f63db30-b64d-4042-b50c-60bee70fa23b" width=90% heigth=auto>
 
 
+
+#### 3. create desk page:
+
+```
+bench --site <site-name> add-desk-page --app <app-name>
+```
+<hr>
+
 #### Update Vue to the latest
 
 go to - cd apps/[your_app_name]/[vue-app]
@@ -111,11 +119,6 @@ https://www.npmjs.com/package/vue-chartjs <-- easily create reuseable chart comp
 
 https://www.npmjs.com/package/vue3-apexcharts <--  build interactive visualizations in vue (npm i vue3-apexcharts)
 
-#### 3. create desk page:
-
-```
-bench --site <site-name> add-desk-page --app <app-name>
-```
 
 <hr>
 
