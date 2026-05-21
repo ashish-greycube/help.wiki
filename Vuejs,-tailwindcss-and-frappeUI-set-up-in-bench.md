@@ -53,6 +53,7 @@ yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
 | [plyr](https://www.npmjs.com/package/plyr) | Media player that supports modern browsers | `npm i plyr` |
 | [vue-chartjs](https://www.npmjs.com/package/vue-chartjs) | Easily create reusable chart components | `npm i vue-chartjs` |
 | [vue3-apexcharts](https://www.npmjs.com/package/vue3-apexcharts) | Build interactive visualizations in Vue | `npm i vue3-apexcharts` |
+| [VuePDF](https://www.npmjs.com/package/@tato30/vue-pdf) | Flexibly Render PDF Pages Within vue | `npm i @tato30/vue-pdf` |
 
 #### 7. build
 
