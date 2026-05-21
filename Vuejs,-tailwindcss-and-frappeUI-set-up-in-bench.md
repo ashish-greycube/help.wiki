@@ -9,7 +9,7 @@ ref: https://github.com/NagariaHussain/doppio?tab=readme-ov-file#doppio
 #### 1. Create Custom new-app:
 
 ```
-bench new-app app_name
+bench new-app <your_app_name>
 ```
 
 #### 2. Add frappe-ui:
@@ -22,26 +22,27 @@ bench add-frappe-ui
 
 
 
-#### 3. create desk page:
+#### 3. create desk page (optional):
 
 ```
-bench --site <site-name> add-desk-page --app <app-name>
+bench --site <site-name> add-desk-page --app <your_app_name>
 ```
 <hr>
 
-#### Update Vue to the latest
+go to - cd apps/<your_app_name>/<frontend>
 
-go to - cd apps/[your_app_name]/[vue-app]
+#### 4. Update Vue to the latest
+
 ```
 yarn add vue@latest 
 ```
 
-#### Update Tailwind and its peers
+#### 5. Update Tailwind and its peers
 ```
 yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
 ```
 
-#### Add Require Dependencies
+#### 6. Add Require Dependencies
 
 | Package | Description | Installation Command |
 |---------|-------------|----------------------|
@@ -53,19 +54,22 @@ yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
 | [vue-chartjs](https://www.npmjs.com/package/vue-chartjs) | Easily create reusable chart components | `npm i vue-chartjs` |
 | [vue3-apexcharts](https://www.npmjs.com/package/vue3-apexcharts) | Build interactive visualizations in Vue | `npm i vue3-apexcharts` |
 
+#### 7. build
 
-<hr>
+```
+npm run dev
+npm run build
+```
+
+or 
 
 ```
 "dev": "cd <your-vue-app-folder> && yarn dev",
 "build": "cd <your-vue-app-folder> && yarn build"
 ```
 
-or 
-```
-npm run dev
-npm run build
-```
+
+
 <hr>
 
 #### B. Manual Steps:
