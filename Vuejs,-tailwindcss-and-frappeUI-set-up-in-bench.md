@@ -42,7 +42,12 @@ yarn add vue@latest
 yarn add -D tailwindcss@latest postcss@latest autoprefixer@latest
 ```
 
-#### 6. Add Require Dependencies
+#### 6. Update FrappeUI
+```
+npm install frappe-ui@latest
+```
+
+#### 7. Add Require Dependencies
 
 | Package | Description | Installation Command |
 |---------|-------------|----------------------|
