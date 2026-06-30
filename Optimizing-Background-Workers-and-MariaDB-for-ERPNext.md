@@ -25,7 +25,7 @@ nproc
 Open the common site configuration file:
 
 ```bash
-cd ~/frappe-bench
+cd frappe-bench
 nano sites/common_site_config.json
 ```
 
@@ -40,7 +40,17 @@ After making changes to the configuration, run the following commands:
 
 ```bash
 cd /home/frappe/frappe-bench
+```
 
+Take backup of nginx.conf and supervisor.conf
+```bash
+cd config
+~/frappe-bench/config$ cp supervisor.conf supervisor.conf_[date]_[month]
+~/frappe-bench/config$ cp nginx.conf nginx.conf_[date]_[month]
+```
+
+
+```bash
 bench setup supervisor
 bench setup nginx
 
