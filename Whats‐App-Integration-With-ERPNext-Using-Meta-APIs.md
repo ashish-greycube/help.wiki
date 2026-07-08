@@ -187,7 +187,7 @@ curl 'https://graph.facebook.com/v25.0/<PHONE_NO_ID>/register' \
   "messaging_product": "whatsapp",
   "pin": "<PIN>"
 }'
-
+```
 ---
 
 ### Phase 10: Data Collected During These Steps
@@ -217,3 +217,33 @@ After completing all the above steps, you will have the following information:
 - **Business ID / WABA ID:** `<YOUR_WABA_ID>`
 - **Permanent Access Token:** `<YOUR_PERMANENT_ACCESS_TOKEN>`
 - **Temporary Test Token:** `<YOUR_TEST_ACCESS_TOKEN>`
+
+---
+
+### 11. Configure WhatsApp Account
+
+Install [Frappe Whatsapp](https://github.com/shridarpatil/frappe_whatsapp) in ERPNext
+
+Go to **WhatsApp Account** in Frappe and enter the required credentials:
+
+- **Account Name**
+- **Access Token**
+- **Phone Number ID**
+- **Business Account ID**
+- **App ID**
+- **Webhook Verify Token**
+
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/c8cbc506-7731-430b-9075-23f9849eb929" />
+
+### 12. Template Syncronization
+
+Go to **Whatsapp Template** and Click on Sync From Meta to fetch all the template you created in Meta in ERPNext
+
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/53ec078d-0cd7-4845-bf5e-13aa57e073dc" />
+
+### 13. Setup Notification
+
+Go to **Whatsapp Notification** and Create New Notification as shown in below image
+
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d3062e22-4be8-402f-b5c5-4defca4b7bdb" />
+
