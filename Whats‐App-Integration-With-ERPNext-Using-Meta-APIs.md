@@ -2,6 +2,10 @@
 
 1. Facebook account or managed Meta account
 2. WhatsApp number that is not active on either WhatsApp Business or WhatsApp Messenger
+3. GST Certificate Of Client (Required At The Time Of Business Verification)
+4. Debit/Credit Card (Required For Payment Method Setup)
+
+Pricing Link Per Message: [Link](https://l.facebook.com/l.php?u=https%3A%2F%2Fbusiness.whatsapp.com%2Fproducts%2Fplatform-pricing%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExTUlXam5KenRURmZWRUdyZXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR66cDgsGTChciYDLfd73sBz3MlJKMLhjJvCQRp_veR0-dmv3wEVVRUpTPc2Hg_aem_Xrn9gD1UFq0TEF6iqzfbTg%23rates&h=AUD_dej9RioS9B3jnq72TWt8nrg_5l221SRlcmrNdepij7LWFj0OIaho4pGfs7ex7AnwlpFIQL41crppdl435K_iECQ4ub1JO1Nq_nQfa0PtV3J5U5H18_86wVjREg)
 
 ---
 
