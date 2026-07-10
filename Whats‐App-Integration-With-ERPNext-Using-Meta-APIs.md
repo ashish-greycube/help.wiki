@@ -1,6 +1,6 @@
 ### Prerequisites
 
-1. Facebook account or managed Meta account
+1. Facebook account or managed Meta account [Link](https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fdevelopers.facebook.com%2Fapps#)
 2. WhatsApp number that is not active on either WhatsApp Business or WhatsApp Messenger
 3. GST Certificate Of Client (Required At The Time Of Business Verification)
 4. Debit/Credit Card (Required For Payment Method Setup)
