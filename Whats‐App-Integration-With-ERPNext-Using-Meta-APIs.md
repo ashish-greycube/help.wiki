@@ -176,7 +176,7 @@ Inside the **Developer Dashboard**:
 
 ---
 
-### Phase 9: Mobile Number Status Verification
+### Phase 9: Mobile Number Status Verification & Swith App to Live Mode
 
 1. Check the status of your permanent mobile number. It should show **Connected**.
 
@@ -192,6 +192,9 @@ curl 'https://graph.facebook.com/v25.0/<PHONE_NO_ID>/register' \
   "pin": "<PIN>"
 }'
 ```
+
+Go to your app section and click on created app. Now you can see publish options in sidebar. Click it > Add Privacy Policy Link & Publish the app. By doing this your app will be switched to Live Mode and can be used for production use.
+
 ---
 
 ### Phase 10: Data Collected During These Steps
@@ -251,3 +254,9 @@ Go to **Whatsapp Notification** and Create New Notification as shown in below im
 
 <img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/d3062e22-4be8-402f-b5c5-4defca4b7bdb" />
 
+---
+
+### Points to Consider When Sending Template Messages
+
+- Avoid sending a large number of template messages to a recipient without receiving or waiting for a response.
+- Sending excessive outbound template messages without user engagement may cause Meta to temporarily restrict or limit messaging to that recipient as an anti-spam measure
