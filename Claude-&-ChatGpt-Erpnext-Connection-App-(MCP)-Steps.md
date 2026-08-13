@@ -41,6 +41,7 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <hr>
 
+## ChatGPT MCP Setup Steps
 
 Cost:
 [ChatGPT Pricing](https://chatgpt.com/pricing/)
