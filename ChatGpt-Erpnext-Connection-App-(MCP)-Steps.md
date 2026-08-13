@@ -1,7 +1,51 @@
+## Claude MCP Setup Steps
+
+Cost:
+[Claude Pricing](https://claude.com/pricing)
+
+Minimum Requirement: Purchase **Pro** Plan
+
+<img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/86d1d287-fb40-4e29-b979-03cccb295ed0" />
+
+### One-Time Setup Steps
+**1. Login to Claude** : Sign in to your Claude account.
+
+**2. purchase subscription** : Upgrade your account to the **Pro** plan from the pricing page.
+
+**3. app creation steps** 
+
+* Go To Settings
+
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/1f8ba763-320b-4c3a-8cbc-5b30392db963" />
+
+* Connectors -> Add -> Add Custom Connector
+
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/48ad0136-88df-46ef-8fa5-deedf1795158" />
+
+* Enter the required details and click **"Add"**.
+
+MCP Server URL: 
+```
+https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_mcp
+```
+
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f68b64ac-9a4b-4e8f-ad7f-a56127018049" />
+
+**4. Ensure Data Privacy Settings**
+
+* Go To Privacy and update follwing settings:
+
+**Help improve our AI models : off**
+
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
+
+<hr>
+
+
 Cost:
 [ChatGPT Pricing](https://chatgpt.com/pricing/)
 
-Purchase **Plus** Plan
+Minimum Requirement: Purchase **Plus** Plan
 
 <img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5d4adb7-c728-42ec-8479-5aa17b886bb2" />
 
