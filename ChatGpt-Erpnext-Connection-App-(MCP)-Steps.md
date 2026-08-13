@@ -12,11 +12,10 @@ Purchase **Plus** Plan
 
 **3. app creation steps** 
 
-* Go to Settings
- <img width="40%" height="auto" alt="image" src="https://github.com/user-attachments/assets/302bfd74-0af9-48ae-98b8-9cb6a9c3a650" />
+* Plugins → Create App (+)
 
-* Apps → Create App
-<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/253a76a7-910e-4173-a028-e6f1f6279a4a" />
+<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ac05554-2561-4264-a0c6-166afa20c352" />
+
 
 * Enter the required details and click **"Create"**.
 
