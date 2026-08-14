@@ -1,4 +1,4 @@
-# 📋 WhatsApp Business API Onboarding Prerequisites Guide
+# WhatsApp Business API Onboarding Prerequisites Guide
 
 **Purpose:** This document outlines the prerequisites and step-by-step onboarding instructions required from clients before starting a WhatsApp Business API integration.
 
