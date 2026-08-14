@@ -61,7 +61,7 @@ Provide digital copies (PDF or JPG) of **at least one** of the following matchin
 1. Ensure a personal Facebook account is active and protected with **Two-Factor Authentication (2FA)**.
 2. Go to [business.facebook.com](https://business.facebook.com) and create a **Business Portfolio**.
 3. Set the country to your local country and enter the **Legal Business Name** exactly as it appears on your Commercial Registration (CR), Tax/VAT Certificate, or Incorporation Document.
-4. Fill up all the details in Business Information Page.
+4. Fill up all the details(Proper Business Name, Company Email, Company Address, Company Mobile) in Business Information Page.
 
 ---
 
