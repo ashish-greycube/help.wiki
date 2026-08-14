@@ -23,7 +23,7 @@
 ---
 
 ### B. WhatsApp Phone Number
-* A clean mobile **not active** on either WhatsApp Messenger or WhatsApp Business App.
+* A clean mobile number **not active** on either WhatsApp Messenger or WhatsApp Business App.
 * *Note:* If currently active, the WhatsApp account associated with this number must be deleted inside the app prior(Click on 3 dots shown above > Settings > Account > Delete Account) to API setup.
 
 ---
