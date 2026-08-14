@@ -20,7 +20,7 @@ Minimum Requirement: Purchase **Pro** Plan
 
 * Connectors -> Add -> Add Custom Connector
 
-<img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/48ad0136-88df-46ef-8fa5-deedf1795158" />
+<img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/48ad0136-88df-46ef-8fa5-deedf1795158" />
 
 * Enter the required details and click **"Add"**.
 
@@ -29,7 +29,7 @@ MCP Server URL:
 https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_mcp
 ```
 
-<img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f68b64ac-9a4b-4e8f-ad7f-a56127018049" />
+<img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f68b64ac-9a4b-4e8f-ad7f-a56127018049" />
 
 **4. Ensure Data Privacy Settings**
 
@@ -37,7 +37,7 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 **Help improve our AI models : off**
 
-<img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
+<img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
 
 <hr>
 
