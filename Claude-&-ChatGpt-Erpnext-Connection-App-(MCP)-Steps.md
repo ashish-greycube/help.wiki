@@ -59,7 +59,7 @@ Minimum Requirement: Purchase **Plus** Plan
 
 * Plugins → Create App (+)
 
-<img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ac05554-2561-4264-a0c6-166afa20c352" />
+<img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ac05554-2561-4264-a0c6-166afa20c352" />
 
 
 * Enter the required details and click **"Create"**.
