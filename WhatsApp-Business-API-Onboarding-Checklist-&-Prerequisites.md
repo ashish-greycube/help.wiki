@@ -11,7 +11,7 @@
   * If you prefer our team to handle the entire creation process, provide the login credentials for a designated Facebook account secured with **Two-Factor Authentication (2FA)**.
 
 * **Option B (Recommended - Self Setup & Access Invite - Optional):**
-  1. Ensure you have an active personal Facebook account secured with **Two-Factor Authentication (2FA)**.
+  1. Ensure you have an active Facebook account secured with **Two-Factor Authentication (2FA)**.
   2. Create a Business Portfolio at [business.facebook.com](https://business.facebook.com). Set the country to **India** and enter your **Legal Business Name** exactly as it appears on your GST Certificate or official business documents.
   3. Go to **Business Settings → Users → People**.
   4. Click **Invite People**.
@@ -24,7 +24,7 @@
 
 ### B. WhatsApp Phone Number
 * A clean mobile or landline number **not active** on either WhatsApp Messenger or WhatsApp Business App.
-* *Note:* If currently active, the WhatsApp account associated with this number must be deleted inside the app prior to API setup.
+* *Note:* If currently active, the WhatsApp account associated with this number must be deleted inside the app prior(Click on 3 dots shown above > Settings > Account > Delete Account) to API setup.
 
 ---
 
