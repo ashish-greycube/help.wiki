@@ -31,6 +31,10 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f68b64ac-9a4b-4e8f-ad7f-a56127018049" />
 
+* When Connecting to an ERPNext Site via OAuth Automatically:
+
+<img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/d7cf9ecc-9ec5-48c2-bca7-a8b86290544e" />
+
 **4. Ensure Data Privacy Settings**
 
 * Go To Privacy and update follwing settings:
@@ -38,6 +42,10 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 **Help improve our AI models : off**
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
+
+<b>You can now start with the ERPNext Prompt.</b>
+
+<br><br>
 
 <hr>
 
