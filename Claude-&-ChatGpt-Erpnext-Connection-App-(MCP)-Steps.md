@@ -43,7 +43,7 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
 
-<b>You can now start with the ERPNext Prompt.</b>
+<b>You can now start with the ERPNext Prompt in Claude.</b>
 
 <br><br>
 
