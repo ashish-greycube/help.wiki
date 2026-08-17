@@ -7,6 +7,12 @@ Minimum Requirement: Purchase **Pro** Plan
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/86d1d287-fb40-4e29-b979-03cccb295ed0" />
 
+<br>
+
+**Note:** The app connection step must be completed on a **laptop or desktop**, as the Claude mobile app does not support connecting apps.
+
+Once you connect the app using Claude on your laptop/desktop, you can use the connected app from the **Claude mobile app** as well.
+
 ### One-Time Setup Steps
 **1. Login to Claude** : Sign in to your Claude account.
 
@@ -43,7 +49,9 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/dab637de-f8cf-427d-8830-542eb1d7785a" />
 
-<b>You can now start with the ERPNext Prompt in Claude.</b>
+<b>You can now start with the ERPNext Prompt in Claude.</b><br>
+
+**Note:** Claude does not provide token usage information in the chat interface.
 
 <br><br>
 
@@ -95,5 +103,7 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 
 <img width="60%" height="auto" alt="image" src="https://github.com/user-attachments/assets/2335cf77-7764-47e8-bd00-70c5abb9a882" />
 
+
+**Note:** ChatGPT does not provide token usage information in the chat interface.
 
 Prompt List: https://docs.google.com/spreadsheets/d/1dXNZRsUzD0lW4nzjC-dTYv0Hf7C04rLSfY3-WyGSrHs/edit?gid=0#gid=0
