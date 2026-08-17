@@ -11,8 +11,8 @@ You can use whichever **Claude** and/or **OpenAI** models your administrator has
 
 You can generate an API key from the respective AI provider's console and add it to **GC AI Settings**:
 
-* **Claude:** `console.anthropic.com`
-* **OpenAI:** `platform.openai.com`
+* **Claude:** [console.anthropic.com](https://console.anthropic.com/settings/keys)
+* **OpenAI:** [platform.openai.com](https://platform.openai.com/api-keys)
 
 Both providers require you to purchase credits on their platform before an API key will work. A free account alone is not sufficient.
 
