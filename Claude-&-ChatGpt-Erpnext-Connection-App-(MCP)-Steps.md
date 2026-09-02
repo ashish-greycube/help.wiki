@@ -62,7 +62,7 @@ https://your-site.com/api/method/frappe_assistant_core.api.fac_endpoint.handle_m
 Cost:
 [ChatGPT Pricing](https://chatgpt.com/pricing/)
 
-Minimum Requirement: Purchase **Plus** Plan
+Minimum Requirement: Purchase CHatGPT **Plus** Plan
 
 <img width="70%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5d4adb7-c728-42ec-8479-5aa17b886bb2" />
 
