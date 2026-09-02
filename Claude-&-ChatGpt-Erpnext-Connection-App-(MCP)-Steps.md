@@ -3,7 +3,7 @@
 Cost:
 [Claude Pricing](https://claude.com/pricing)
 
-Minimum Requirement: Purchase **Pro** Plan
+Minimum Requirement: Purchase Claude **Pro** Plan
 
 <img width="80%" height="auto" alt="image" src="https://github.com/user-attachments/assets/86d1d287-fb40-4e29-b979-03cccb295ed0" />
 
